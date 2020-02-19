@@ -33,26 +33,26 @@ Description :
 
 
 Priorité n°4 :
-En tant qu’utilisateur, je veux pouvoir naviguer sur les différentes pages du site via un menu.`<br>`
+En tant qu’utilisateur, je veux pouvoir naviguer sur les différentes pages du site via un menu.
 Priorité n°5 :
-En tant qu’utilisateur, je veux pouvoir accéder à mon profil.`<br>`
+En tant qu’utilisateur, je veux pouvoir accéder à mon profil.
 Priorité n°6 :
-En tant qu’utilisateur, je veux pouvoir accéder à une page “abonnement”.`<br>`
+En tant qu’utilisateur, je veux pouvoir accéder à une page “abonnement”.
 Priorité n°7 :
-En tant qu’utilisateur, je veux pouvoir choisir “l’abonnement” que je veux.`<br>`
+En tant qu’utilisateur, je veux pouvoir choisir “l’abonnement” que je veux.
 Priorité n°8 :
-En tant qu’utilisateur, je veux pouvoir me désabonner à tout moment.`<br>`
+En tant qu’utilisateur, je veux pouvoir me désabonner à tout moment.
 Priorité n°9 :
-En tant qu’utilisateur, je veux pouvoir retourner sur la page d'accueil peu importe ou je suis.`<br>`
+En tant qu’utilisateur, je veux pouvoir retourner sur la page d'accueil peu importe ou je suis.
 Priorité n°10 :
-En tant qu’utilisateur, je veux pouvoir contacter les modérateurs depuis le site web.`<br>`
+En tant qu’utilisateur, je veux pouvoir contacter les modérateurs depuis le site web.
 Priorité n°11 :
-En tant qu’utilisateur, je veux pouvoir dialoguer avec les autres membres du site.`<br>`
+En tant qu’utilisateur, je veux pouvoir dialoguer avec les autres membres du site.
 Priorité n°12 :
-En tant qu’utilisateur, je veux avoir une page “forum” ou canal de discussion pour échanger avec les autres.`<br>`
+En tant qu’utilisateur, je veux avoir une page “forum” ou canal de discussion pour échanger avec les autres.
 Priorité n°13 :
-En tant qu’utilisateur, je veux avoir accès à un historique des paris réalisés pour 1 mois. `<br>`
+En tant qu’utilisateur, je veux avoir accès à un historique des paris réalisés pour 1 mois. 
 Priorité n°14 :
-En tant qu’utilisateur, je veux avoir un suivi de ma bankroll.`<br>`
+En tant qu’utilisateur, je veux avoir un suivi de ma bankroll.
 Priorité n°15 :
-En tant qu’utilisateur, je veux avoir accès aux paris du jour en 3 clic.`<br>`
+En tant qu’utilisateur, je veux avoir accès aux paris du jour en 3 clic.
