@@ -32,28 +32,27 @@ Description :
 
 
 
-
 Priorité n°4 :
-En tant qu’utilisateur, je veux pouvoir naviguer sur les différentes pages du site via un menu.
+En tant qu’utilisateur, je veux pouvoir naviguer sur les différentes pages du site via un menu.`<br>`
 Priorité n°5 :
-En tant qu’utilisateur, je veux pouvoir accéder à mon profil.
+En tant qu’utilisateur, je veux pouvoir accéder à mon profil.`<br>`
 Priorité n°6 :
-En tant qu’utilisateur, je veux pouvoir accéder à une page “abonnement”.
+En tant qu’utilisateur, je veux pouvoir accéder à une page “abonnement”.`<br>`
 Priorité n°7 :
-En tant qu’utilisateur, je veux pouvoir choisir “l’abonnement” que je veux.
+En tant qu’utilisateur, je veux pouvoir choisir “l’abonnement” que je veux.`<br>`
 Priorité n°8 :
-En tant qu’utilisateur, je veux pouvoir me désabonner à tout moment.
+En tant qu’utilisateur, je veux pouvoir me désabonner à tout moment.`<br>`
 Priorité n°9 :
-En tant qu’utilisateur, je veux pouvoir retourner sur la page d'accueil peu importe ou je suis.
+En tant qu’utilisateur, je veux pouvoir retourner sur la page d'accueil peu importe ou je suis.`<br>`
 Priorité n°10 :
-En tant qu’utilisateur, je veux pouvoir contacter les modérateurs depuis le site web.
+En tant qu’utilisateur, je veux pouvoir contacter les modérateurs depuis le site web.`<br>`
 Priorité n°11 :
-En tant qu’utilisateur, je veux pouvoir dialoguer avec les autres membres du site.
+En tant qu’utilisateur, je veux pouvoir dialoguer avec les autres membres du site.`<br>`
 Priorité n°12 :
-En tant qu’utilisateur, je veux avoir une page “forum” ou canal de discussion pour échanger avec les autres.
+En tant qu’utilisateur, je veux avoir une page “forum” ou canal de discussion pour échanger avec les autres.`<br>`
 Priorité n°13 :
-En tant qu’utilisateur, je veux avoir accès à un historique des paris réalisés pour 1 mois. 
+En tant qu’utilisateur, je veux avoir accès à un historique des paris réalisés pour 1 mois. `<br>`
 Priorité n°14 :
-En tant qu’utilisateur, je veux avoir un suivi de ma bankroll.
+En tant qu’utilisateur, je veux avoir un suivi de ma bankroll.`<br>`
 Priorité n°15 :
-En tant qu’utilisateur, je veux avoir accès aux paris du jour en 3 clic.
+En tant qu’utilisateur, je veux avoir accès aux paris du jour en 3 clic.`<br>`
