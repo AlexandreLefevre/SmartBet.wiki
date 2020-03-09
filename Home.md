@@ -1,1 +1,1 @@
-Welcome to the SmartBet wiki!
+## Welcome to the riv4lgaming wiki!
