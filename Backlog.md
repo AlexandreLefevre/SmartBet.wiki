@@ -1,10 +1,8 @@
-Backlog : 
-
 Priorité n°1 :
 
-En tant qu’utilisateur, je veux pouvoir accéder au site sur mon navigateur internet.
+En tant qu’utilisateur, je veux pouvoir accéder au site sur mon navigateur internet afin de pouvoir le trouver le site en faisant une recherche sur n’importe quel navigateur.
 
-Critères de réussite : Le front-end du site est créé et affiche les différentes fonctionnalités qui vont être implémentées par la suite. Le site possède un nom de domaine et est accessible en ligne .
+Critères de réussite : Le front-end du site est créé et affiche les différentes fonctionnalités qui vont être implémentées par la suite. Le site possède un nom de domaine et est accessible en ligne via une recherche simple.
 
 Description : 
 1) Mise en place de l’interface graphique du site web. Création d’un premier site  “vitrine” qui affichera les différents éléments du site.
@@ -12,7 +10,7 @@ Description :
 
 Priorité n°2 :
 
-En tant qu’utilisateur, je veux pouvoir m’inscrire sur le site.
+En tant qu’utilisateur, je veux pouvoir m’inscrire sur le site afin d’avoir un espace personnel (“profil”) sur le site reprenant mes informations (quel jeu je joue, mes intérêts et ce que je recherche).
 
 Critères de réussite : L’utilisateur à la possibilité de s’inscrire sur le site via un formulaire. Les données de l’utilisateur s’enregistrent dès lors sur une base de données reliée à notre site.
 
@@ -22,37 +20,29 @@ Description :
 
 Priorité n°3 :
 
-En tant qu’utilisateur, je veux avoir accès au pronostic.
+En tant qu’utilisateur, je veux avoir accès au”forum” afin de pouvoir trouver des partenaires pour créer un groupe et jouer avec et discuter avec eux pour être sur que nous recherchions la même chose.
 
-Critères de réussite : L’utilisateur peut accéder à une page reprenant les pronostic pour les x jours qui suivent. Les pronostic sont ajouté par un compte administrateur.
+Critères de réussite : L’utilisateur peut accéder aux différents postes créés précédemment et peut créer son annonce personnel. Tous les gens peuvent voir son “annonce” et ceux inscrits peuvent y répondre.
 
 Description :  
-1)  Les pronostics s’ajoutent de manière dynamique sur le site.
-2)  Création d’un compte administrateur qui possède des fonctionnalité supplémentaire. (ajout de pronostic, liste des abonnés, …).
+1) Les posts s’ajoutent de manière dynamique sur le site.
+2) Création d’un chat entre les membres sous leurs annonces leurs permettant de discuter entre eux.
+
 
 
 
 Priorité n°4 :
-En tant qu’utilisateur, je veux pouvoir naviguer sur les différentes pages du site via un menu.
+En tant qu’utilisateur, je veux pouvoir naviguer sur les différentes pages du site via un menu afin de ne pas devoir retourner sur la page d’acceuil pour naviguer sur les différentes page du site.
 Priorité n°5 :
-En tant qu’utilisateur, je veux pouvoir accéder à mon profil.
+En tant qu’utilisateur, je veux pouvoir accéder à mon profil afin de pouvoir consulter mes différentes annonces et y accéder, mon historique de tournoi, et mes communautés.
 Priorité n°6 :
-En tant qu’utilisateur, je veux pouvoir accéder à une page “abonnement”.
+En tant qu’utilisateur, je veux pouvoir accéder aux annonces que d’un seul jeu via une recherche afin de ne pas devoir chercher à travers toutes les annonces et trouver les annonces qui me correspondent rapidement.
 Priorité n°7 :
-En tant qu’utilisateur, je veux pouvoir choisir “l’abonnement” que je veux.
+En tant qu’utilisateur, je veux pouvoir supprimer mon compte à tout moment afin de ne plus être contacté par les autres utilisateurs et qu’on ne puisse pas me retrouver sur le site.
 Priorité n°8 :
-En tant qu’utilisateur, je veux pouvoir me désabonner à tout moment.
+En tant qu’utilisateur, je veux pouvoir retourner sur la page d'accueil peu importe ou je suis afin de pouvoir repartir rapidement ou je le souhaite.
 Priorité n°9 :
-En tant qu’utilisateur, je veux pouvoir retourner sur la page d'accueil peu importe ou je suis.
+En tant qu’utilisateur, je veux pouvoir contacter les modérateurs depuis le site web afin de ne pas rester coincé en cas de problème sur le site web et pouvoir rendre un feedback à ceux ci si je le souhaite.
 Priorité n°10 :
-En tant qu’utilisateur, je veux pouvoir contacter les modérateurs depuis le site web.
-Priorité n°11 :
-En tant qu’utilisateur, je veux pouvoir dialoguer avec les autres membres du site.
-Priorité n°12 :
-En tant qu’utilisateur, je veux avoir une page “forum” ou canal de discussion pour échanger avec les autres.
-Priorité n°13 :
-En tant qu’utilisateur, je veux avoir accès à un historique des paris réalisés pour 1 mois. 
-Priorité n°14 :
-En tant qu’utilisateur, je veux avoir un suivi de ma bankroll.
-Priorité n°15 :
-En tant qu’utilisateur, je veux avoir accès aux paris du jour en 3 clic.
+En tant qu’utilisateur, je veux pouvoir entrer en chat avec les autres membres du site afin de finaliser la création du groupe via une annonce ou de discuter avec le créateur d’un tournoi.
+
