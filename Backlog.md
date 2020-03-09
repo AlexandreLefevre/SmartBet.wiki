@@ -32,17 +32,30 @@ Description :
 
 
 Priorité n°4 :
+
 En tant qu’utilisateur, je veux pouvoir naviguer sur les différentes pages du site via un menu afin de ne pas devoir retourner sur la page d’acceuil pour naviguer sur les différentes page du site.
+
 Priorité n°5 :
+
 En tant qu’utilisateur, je veux pouvoir accéder à mon profil afin de pouvoir consulter mes différentes annonces et y accéder, mon historique de tournoi, et mes communautés.
+
 Priorité n°6 :
+
 En tant qu’utilisateur, je veux pouvoir accéder aux annonces que d’un seul jeu via une recherche afin de ne pas devoir chercher à travers toutes les annonces et trouver les annonces qui me correspondent rapidement.
+
 Priorité n°7 :
+
 En tant qu’utilisateur, je veux pouvoir supprimer mon compte à tout moment afin de ne plus être contacté par les autres utilisateurs et qu’on ne puisse pas me retrouver sur le site.
+
 Priorité n°8 :
+
 En tant qu’utilisateur, je veux pouvoir retourner sur la page d'accueil peu importe ou je suis afin de pouvoir repartir rapidement ou je le souhaite.
+
 Priorité n°9 :
+
 En tant qu’utilisateur, je veux pouvoir contacter les modérateurs depuis le site web afin de ne pas rester coincé en cas de problème sur le site web et pouvoir rendre un feedback à ceux ci si je le souhaite.
+
 Priorité n°10 :
+
 En tant qu’utilisateur, je veux pouvoir entrer en chat avec les autres membres du site afin de finaliser la création du groupe via une annonce ou de discuter avec le créateur d’un tournoi.
 
