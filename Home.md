@@ -70,3 +70,10 @@ En tant qu’utilisateur, je veux pouvoir retourner sur la page d'accueil peu im
 En tant qu’utilisateur, je veux pouvoir contacter les modérateurs depuis le site web afin de ne pas rester coincé en cas de problème sur le site web et pouvoir rendre un feedback à ceux ci si je le souhaite.
 ## Priorité n°10 :
 En tant qu’utilisateur, je veux pouvoir entrer en chat avec les autres membres du site afin de finaliser la création du groupe via une annonce ou de discuter avec le créateur d’un tournoi.
+
+# Liens
+Trello
+https://trello.com/smartbet4
+
+Clockify
+https://clockify.me/dashboard
