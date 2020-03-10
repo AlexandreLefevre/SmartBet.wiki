@@ -14,4 +14,14 @@ ReactJS crée son propre DOM virtuel où sont rattachés vos composants. Cette a
 
 ReactJS utilise une syntaxe spéciale appelé JSX, qui permet de mixer l’HTML et le Javascript. Ce n’est pas obligatoire – vous pouvez toujours écrire votre app ReactJS en Javascript natif – mais nous vous suggérons très fortement d’essayer cette nouvelle syntaxe car elle vous permet d’écrire vos composants très facilement. Être capable de mettre une touche de HTML dans vos fonctions de rendu sans avoir à concaténer vos chaines, c’est fantastique ! Et après quelque temps cela devient très naturel.
 ## DB
-### MySQL
+### MongoDB
+Un des gros avantages de MongoDB est qu’il est possible de déployer les nouvelles fonctionnalités en  peu de temps : 
+Au fil des expériences, nous avons vu MongoDB évoluer à un rythme dingue. À l’heure actuelle, vous pouvez facilement utiliser MongoDB. Certains utilisateurs trouvaient qu’il fallait beaucoup de temps pour développer une application avec MongoDB. Mais aujourd’hui la communauté MongoDB s’est bien développée et prospère.
+
+Le support proposé par MongoDB est de très bonne qualité. Ils sont toujours pertinents et répondent de manière très rapide. Précis et concis ils ont toujours un raisonnement exact pour votre problème. La fonctionnalité la plus appréciable est que pratiquement toutes les langues sont prises en charge par MongoDB pour le développement d’applications. Ce qui a facilitera le travail si vous faites partie d’une équipe internationale et que certains de vos développeurs et ne sont pas habitués à MongoDB.
+
+Avec l’intégration de Spark, MongoDB propose de nouveaux horizons pour l’analyse qui sont incroyable. Nous avons besoin de plus de telles fonctionnalités pour l’analyse.
+
+ Il est possible de récupérer simplement des documents, et ce ultra rapidement. En essayant d’utiliser MongoDB comme un système relationnel on peut s’exposer et avoir des problèmes, mais si vous apprenez comment il est destiné à être utilisé, vous aurez très peu de souci au niveau de la performance.
+
+Avec tous les résultats de nos tests de performance, nous sommes assez satisfaits. La sécurité est améliorée avec la communication https entre les nœuds de jeux de réplicas. Même ici, vous avez un accès de niveau utilisateur comme une base de données relationnelle, mais les données peuvent être beaucoup plus développées qu’une base de données relationnelle. Avec MongoDB, les performances obtenues étaient phénoménales et nous ont aidés à supprimer l’utilisation du serveur de mise en cache.
