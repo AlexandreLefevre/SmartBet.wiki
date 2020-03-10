@@ -2,7 +2,7 @@
 
 ![](https://github.com/AlexandreLefevre/SmartBet/blob/master/riv4lgaming/image/riv4lgaming.png)
 
-Besoin Client : 
+## Besoin Client : 
 Le monde du gaming est en pleine évolution, on peut même dire que ce monde a carrément explosé depuis ces dernières années. Mais bien que celui-ci est en constante expansion les jeux sont des jeux d’équipes et les gens recherchent toujours des coéquipiers avec qui faire équipe sur les différents jeux. 
 
 Le besoin du client est donc, d’avoir un site permettant aux gens de créer des annonces pour trouver des gens avec qui jouer et créer une “équipe” afin de pouvoir évoluer avec des gens et apprendre d’eux. L’objectif est donc de proposer un service qui proposera un forum de discussion à nos utilisateurs de manières gratuites. 
@@ -21,7 +21,7 @@ Les participants aux tournois pourront à la fin de celui-ci remettre un avis su
 Les tournois pourront être créés que pour les jeux dits compétitifs connus par le monde entier il sera exclusivement en français au début mais à terme il faudrait le mettre en anglais pour toucher un maximum de jeu. D’autant plus que la majorité des dialogues in game se font en anglais entre les joueurs. 
 
 
-Backlog : 
+## Backlog : 
 
 # Priorité n°1 :
 
