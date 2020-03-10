@@ -72,8 +72,6 @@ En tant qu’utilisateur, je veux pouvoir contacter les modérateurs depuis le s
 En tant qu’utilisateur, je veux pouvoir entrer en chat avec les autres membres du site afin de finaliser la création du groupe via une annonce ou de discuter avec le créateur d’un tournoi.
 
 # Liens
-Trello
-https://trello.com/smartbet4
+Trello : https://trello.com/smartbet4
 
-Clockify
-https://clockify.me/dashboard
+Clockify : https://clockify.me/dashboard
