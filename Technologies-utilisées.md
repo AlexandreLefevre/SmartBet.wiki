@@ -33,3 +33,6 @@ Avec l’intégration de Spark, MongoDB propose de nouveaux horizons pour l’an
  Il est possible de récupérer simplement des documents, et ce ultra rapidement. En essayant d’utiliser MongoDB comme un système relationnel on peut s’exposer et avoir des problèmes, mais si vous apprenez comment il est destiné à être utilisé, vous aurez très peu de souci au niveau de la performance.
 
 Avec tous les résultats de nos tests de performance, nous sommes assez satisfaits. La sécurité est améliorée avec la communication https entre les nœuds de jeux de réplicas. Même ici, vous avez un accès de niveau utilisateur comme une base de données relationnelle, mais les données peuvent être beaucoup plus développées qu’une base de données relationnelle. Avec MongoDB, les performances obtenues étaient phénoménales et nous ont aidés à supprimer l’utilisation du serveur de mise en cache.
+
+- Le support proposé par MongoDB est de très bonne qualité.
+-Sécurité et performance durable.
