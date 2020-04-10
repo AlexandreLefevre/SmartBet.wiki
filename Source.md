@@ -1,10 +1,19 @@
 # Sources
 
 https://www.codeflow.site/fr/article/mongodb__how-to-install-mongodb-on-windows
+
 https://apidocjs.com/#demo
+
 https://www.npmjs.com/package/nodemailer
+
 https://github.com/react-ga/react-ga
+
 https://github.com/react-ga/react-ga/wiki/React-Router-v4-withTracker
+
 http://www.octetmalin.net/windows/scripts/powershell-activer-execution-des-scripts.php
+
 https://codeburst.io/implementing-nodemailer-5-min-de2d2c781d6b
+
 https://github.com/reduxjs/react-redux
+
+https://www.ideine.fr/react-js/
