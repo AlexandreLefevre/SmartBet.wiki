@@ -19,3 +19,5 @@ https://github.com/reduxjs/react-redux
 https://www.ideine.fr/react-js/
 
 https://apprendre-a-coder.com/apprendre-node-js/
+
+https://www.npmjs.com/package/jsonwebtoken
