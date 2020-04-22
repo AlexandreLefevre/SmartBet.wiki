@@ -1,9 +1,5 @@
 # Welcome to the riv4lgaming wiki!
 
-# Trello : 
-
-[trello GlobalGaminG<3](https://trello.com/b/UpjNvUjz/rivalgaming-3)
-
 # Besoin Client : 
 Le monde du gaming est en pleine évolution, on peut même dire que ce monde a carrément explosé depuis ces dernières années. Mais bien que celui-ci est en constante expansion les jeux sont des jeux d’équipes et les gens recherchent toujours des coéquipiers avec qui faire équipe sur les différents jeux. 
 
@@ -76,6 +72,7 @@ En tant qu’utilisateur, je veux pouvoir contacter les modérateurs depuis le s
 En tant qu’utilisateur, je veux pouvoir entrer en chat avec les autres membres du site afin de finaliser la création du groupe via une annonce ou de discuter avec le créateur d’un tournoi.
 
 # Liens
-Trello : https://trello.com/smartbet4
+
+[trello GlobalGaminG<3](https://trello.com/b/UpjNvUjz/rivalgaming-3)
 
 Clockify : https://clockify.me/dashboard
