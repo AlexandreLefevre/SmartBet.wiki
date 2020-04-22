@@ -73,6 +73,6 @@ En tant qu’utilisateur, je veux pouvoir entrer en chat avec les autres membres
 
 # Liens
 
-[trello GlobalGaminG<3](https://trello.com/b/UpjNvUjz/rivalgaming-3)
+Trello : [GlobalGaminG<3](https://trello.com/b/UpjNvUjz/rivalgaming-3)
 
 Clockify : https://clockify.me/dashboard
