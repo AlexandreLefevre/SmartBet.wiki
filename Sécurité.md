@@ -1,6 +1,5 @@
-# Sécurité de notre application web 
-Afin d'assurer la sécurité de notre application web, il nous faut identifier les différentes menaces ainsi que les solutions qui doivent être misent en place. 
-## Serveur
+Afin d'assurer la sécurité de notre application web, il nous faut identifier les différentes menaces ainsi que les solutions qui doivent être misent en place. Nous les avons classé en trois catégories ( serveur - logiciel - base de données )
+# Serveur
 ### vulnérabilités et menaces:
 `deni service par saturation communication.(hardware, Ddos)`
 
@@ -25,7 +24,7 @@ Afin d'assurer la sécurité de notre application web, il nous faut identifier l
 `actuellement le site n'est pas accessible en ligne.`
 ***
 
-## Logiciel
+# Logiciel
 ### vulnérabilités et menaces: 
 `attaques par injection`
 
@@ -64,6 +63,7 @@ mauvaise gestion des mot-de-passe de la session, échange non/mal chiffré
 
 * framework qui évite les faille XSS "par desing".
 * valider les données venant de requêtes http.
+* librairies et framework utilisé à jour.
 
 `authentification`
 
@@ -76,7 +76,7 @@ mauvaise gestion des mot-de-passe de la session, échange non/mal chiffré
 ### mis en place:
 ***
 
-## Base de Données
+# Base de Données
 Partie la plus importante du point de vue de la sécurité. Car il s'agit des données personnelles des utilisateurs.
 ### vulnérabilités et menaces: 
 `déni de service`
