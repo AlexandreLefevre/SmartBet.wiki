@@ -21,3 +21,5 @@ https://www.ideine.fr/react-js/
 https://apprendre-a-coder.com/apprendre-node-js/
 
 https://www.npmjs.com/package/jsonwebtoken
+
+https://openclassrooms.com/fr/courses/1761931-securisez-vos-applications/5702477-apprivoisez-les-vulnerabilites-des-applications-et-leurs-consequences
