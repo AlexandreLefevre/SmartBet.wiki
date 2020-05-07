@@ -3,7 +3,16 @@ Afin d'assurer la sécurité de notre application web, il nous faut identifier l
 ### vulnérabilités et menaces:
 `deni service par saturation communication.(hardware, Ddos)`
 
+inondation d’un réseau afin d'empêcher son fonctionnement
+
 `capture du traffic http.`
+
+La grande majorité des protocoles Internet font transiter les informations en clair, c'est-à-dire
+de manière non chiffrée. Ainsi, lorsqu'un utilisateur
+du réseau consulte sa messagerie via le protocole POP ou IMAP,
+ou bien surfe sur internet sur des sites dont l'adresse ne commence pas par HTTPS,
+toutes les informations envoyées ou reçues peuvent être interceptées. Afin de
+récupérer les mots de passe circulant dans le flux réseau.
 
 `acces non controlé, pénétration du système.`
 ### risques:
@@ -13,11 +22,19 @@ Afin d'assurer la sécurité de notre application web, il nous faut identifier l
 ### solutions:
 `communication https`
 
+L'HyperText Transfer Protocol Secure (HTTPS, littéralement « protocole de transfert hypertextuel sécurisé ») est la combinaison du HTTP avec une couche de chiffrement comme SSL ou TLS.
+
+HTTPS permet au visiteur de vérifier l'identité du site web auquel il accède, grâce à un certificat d'authentification émis par une autorité tierce, réputée fiable (et faisant généralement partie de la liste blanche des navigateurs internet). Il garantit théoriquement la confidentialité et l'intégrité des données envoyées par l'utilisateur (notamment des informations entrées dans les formulaires) et reçues du serveur. Il peut permettre de valider l'identité du visiteur, si celui-ci utilise également un certificat d'authentification client.
+
 `hardening du serveur (uniquement des logiciel et service indispensable, mise à jour, système de protection firewall proxys IDS).`
 
 `monitoring/logs`
 
+Les erreurs , les problèmes et plus d'informations sont constamment enregistrés et enregistrés pour analyse.
+
 `verification : Pentesting`
+
+Un test d'intrusion est une méthode d'évaluation de la sécurité d'un système d'information ou d'un réseau informatique.
 
 
 ### mis en place:
@@ -29,10 +46,17 @@ Afin d'assurer la sécurité de notre application web, il nous faut identifier l
 `attaques par injection`
 
 des qu'il y a un input utilisateur, un attaquant peut détourné son usage.
+
 * buffer overflow -> écrit données plus importante que prévue
 * injection de code -> JS ou SQL
+
+Cross-site Scripting (XSS) : injecte un code JavaScript arbitraire dans un site Web ou une application Web qui est ensuite exécuté dans le navigateur d’une victime. Impact : Imputation de compte, dégradation.
+
+Injection SQL est un groupe de méthodes d'exploitation de faille de sécurité d'une application interagissant avec une base de données. Elle permet d'injecter dans la requête SQL en cours un morceau de requête non prévu par le système et pouvant en compromettre la sécurité.
+
 * shell injection -> commande à l'OS
-* requête ORM
+
+Injecte les commandes du système d’exploitation en tant qu’utilisateur exécutant l’application Web. Les variations avancées de cette attaque peuvent tirer parti des vulnérabilités de type élévation de privilèges. Impact : Système entier compromis.
 
 `authentification`
 
@@ -47,9 +71,13 @@ mauvaise gestion des mot-de-passe de la session, échange non/mal chiffré
 
 `redirection -> fishing.`
 
+Une technique utilisée par des fraudeurs pour obtenir des renseignements personnels dans le but de perpétrer une usurpation d'identité. La technique consiste à faire croire à la victime qu'elle s'adresse à un tiers de confiance — banque, administration, etc. — afin de lui soutirer des renseignements personnels
+
 `action à l'insu de la victime.`
 
 `défacement de site web.`
+
+Modification non sollicitée de la présentation d'un site web, à la suite du piratage de ce site. Il s'agit donc d'une forme de détournement de site Web
 
 `déni de  service -> boucle infinie`
 ### solutions:
