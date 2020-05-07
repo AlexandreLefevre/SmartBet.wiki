@@ -77,7 +77,6 @@ mauvaise gestion des mot-de-passe de la session, échange non/mal chiffré
 ***
 
 # Base de Données
-Partie la plus importante du point de vue de la sécurité. Car il s'agit des données personnelles des utilisateurs.
 ### vulnérabilités et menaces: 
 `déni de service`
 
