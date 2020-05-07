@@ -102,6 +102,9 @@ Modification non sollicitée de la présentation d'un site web, à la suite du p
 * générer les  IDs de session coté serveur de manière aléatoire avec suffisamment d'entropie.
 * ne pas afficher les CRLs et les invaliders apres loggout, timeout ou inaction.
 ### mis en place:
+
+Aucune données n'est accèssible en front -> tout en  backend.
+
 ***
 
 # Base de Données
@@ -128,3 +131,5 @@ Modification non sollicitée de la présentation d'un site web, à la suite du p
 
 `monitoring/login`
 ### mis en place:
+
+Les mot de passe utilisateur sont chiffrés.
