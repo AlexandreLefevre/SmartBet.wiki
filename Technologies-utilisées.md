@@ -33,6 +33,7 @@ Modèle de données basé sur des documents la recherche de ceux-ci et dans ceux
 Duplication directe, mongoDB est simple à initialiser. 
 Disponible en permanence et analyse des données en temps réel de la base de données pendant les chargements.
 MongoDB a une grosse communauté qui augmente de jour en jour et il est de plus en plus aisé d'avoir de la doc dessus et de prendre en main la bdd (OpenSource).
+
 Avantages :
 * la console mongo exécute du code JavaScript, ce qui est pratique pour insérer des données avec des fonctions JavaScript.
 * Un besoin de redondance et de continuité de service.
