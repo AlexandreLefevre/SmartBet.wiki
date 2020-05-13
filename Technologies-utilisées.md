@@ -1,13 +1,14 @@
 # Choix Technologiques
 ## Back-end
 ### Node.js
-C'est du javascript et comme nous avons tous eu cours en js lors de notre première année et relativement bien aimé nous nous sommes dits que cela serait parfait.
-Utiliser du Node.js côté backend nous permet d'être en fullstack.
-L’utilisation de Node.js en tant que serveur web permet de traiter un gros volume de requêtes simultanément de manière efficace. Cela est du à sa conception asynchrone (modèle non bloquant) permettant d’éviter les attentes. Ainsi, plusieurs requêtes peuvent être lancées en parallèles. Et comme nous manipulons pas de grandes données un système single thread est parfait. 
+Node Js est du javascript et comme nous avons tous eu cours en Js lors de notre première année et relativement bien aimé nous nous sommes dits que cela serait parfait. L’utilisation de Node.js en tant que serveur web permet de traiter un gros volume de requêtes simultanément de manière efficace. Cela est du à sa conception asynchrone (modèle non bloquant) permettant d’éviter les attentes. Ainsi, plusieurs requêtes peuvent être lancées en parallèles. Et comme nous manipulons pas de grandes données un système single thread est parfait. 
 Le nombre de librairies open-source disponibles permettant de réaliser des tâches bien plus facilement, avec une communauté énorme voir la plus grosse communauté actuellement. 
 Nous codons tous sur Visual Studio Code et celui-ci est basé sur Electron, une technologie elle-même basée sur Node.js
 
 #### Avantages
+- Utiliser du Node.js côté backend nous permet d'être en fullstack.
+- Permet de traiter un gros volume de requêtes simultanément .
+- Librairies Open-source.
 
 ## Front-end
 ### React JS
