@@ -17,8 +17,14 @@ Nous codons tous sur Visual Studio Code et celui-ci est basé sur Electron, une 
 ### React JS
 Tout d'abord c'est du JS et cela nous permet d'être entre fullstack avec notre back qui est aussi du JS.
 Le react.js nous permet de mettre à jour qu'une partie de notre site et non tout le site optimisant ainsi la rapidité et évitant de rafraîchir la page inutilement grâce à un DOM virtuel et intelligent. 
+La rapidité est un point fort de React et lui donne un avantage certain sur Angular. React utilise des méthodes de réduction du nombre d'opérations sur le DOM, ainsi que d'optimisation et d'accélération du processus de mise à jour. Le DOM (Document Object Model) permet aussi la gestion de grande base de données associées à notre application web.
 Il est plus simple que le react traditionnel et c'est un des frameworks les plus utilisés dans le monde.
 La communauté qui utilise react.js est énorme et en cas de besoin on peut trouver des réponses facilement. 
+
+#### Avantages
+- Utiliser du React js côté frontend nous permet d'être en fullstack.
+- Utilise une DOM virtuelle pour proposer une expérience fluide et rapide.
+- Grande popularité -> Plus de librairies compatibles et de conseils dans le développement.
 
 
 ## DB
