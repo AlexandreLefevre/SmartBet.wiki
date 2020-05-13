@@ -20,6 +20,7 @@ Le react.js nous permet de mettre à jour qu'une partie de notre site et non tou
 Il est plus simple que le react traditionnel et c'est un des frameworks les plus utilisés dans le monde.
 La communauté qui utilise react.js est énorme et en cas de besoin on peut trouver des réponses facilement. 
 
+
 ## DB
 ### MongoDB
 Un des gros avantages de MongoDB est qu’il est possible de déployer les nouvelles fonctionnalités en  peu de temps : 
