@@ -35,3 +35,7 @@ https://apprendre-a-coder.com/apprendre-node-js/
 https://www.easypartner.fr/blog/5-bonnes-raisons-dutiliser-node-js/
 
 https://www.alioze.com/developpement-nodejs-2017
+
+## Avantages React JS
+
+https://www.ocsigroup.fr/blog/reactjs-vs-angular-quel-est-le-meilleur
