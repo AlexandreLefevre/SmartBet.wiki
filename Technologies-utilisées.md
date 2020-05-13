@@ -36,7 +36,7 @@ MongoDB a une grosse communauté qui augmente de jour en jour et il est de plus 
 
 Avantages :
 * la console mongo exécute du code JavaScript, ce qui est pratique pour insérer des données avec des fonctions JavaScript.
-* Un besoin de redondance et de continuité de service.
+* Flexibilité de la bdd
 * Plus proche des langages de programmation.
 
 Négatifs : 
