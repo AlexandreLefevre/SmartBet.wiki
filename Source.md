@@ -23,3 +23,15 @@ https://apprendre-a-coder.com/apprendre-node-js/
 https://www.npmjs.com/package/jsonwebtoken
 
 https://openclassrooms.com/fr/courses/1761931-securisez-vos-applications/5702477-apprivoisez-les-vulnerabilites-des-applications-et-leurs-consequences
+
+## Avantages Node Js
+
+https://www.smooth-code.com/articles/6-raisons-de-choisir-node-js
+
+https://www.pentalog.fr/blog/developpement-web-pourquoi-doit-on-utiliser-nodejs
+
+https://apprendre-a-coder.com/apprendre-node-js/
+
+https://www.easypartner.fr/blog/5-bonnes-raisons-dutiliser-node-js/
+
+https://www.alioze.com/developpement-nodejs-2017
