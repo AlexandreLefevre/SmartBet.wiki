@@ -6,9 +6,11 @@ Le nombre de librairies open-source disponibles permettant de réaliser des tâc
 Nous codons tous sur Visual Studio Code et celui-ci est basé sur Electron, une technologie elle-même basée sur Node.js
 
 #### Avantages
+- Facile à apprendre grâce à nos bases en Js.
 - Utiliser du Node.js côté backend nous permet d'être en fullstack.
 - Permet de traiter un gros volume de requêtes simultanément .
-- Librairies Open-source.
+- Librairies Open-source, communauté active .
+
 
 ## Front-end
 ### React JS
