@@ -10,6 +10,7 @@ Nous codons tous sur Visual Studio Code et celui-ci est basé sur Electron, une 
 - Utiliser du Node.js côté backend nous permet d'être en fullstack.
 - Permet de traiter un gros volume de requêtes simultanément .
 - Librairies Open-source, communauté active .
+- Sa performance lié au moteur Javascript V8 est reconnu par les entreprises .
 
 
 ## Front-end
