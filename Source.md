@@ -39,3 +39,5 @@ https://www.alioze.com/developpement-nodejs-2017
 ## Avantages React JS
 
 https://www.ocsigroup.fr/blog/reactjs-vs-angular-quel-est-le-meilleur
+
+https://www.acseo.fr/6-raisons-daimer-reactjs
