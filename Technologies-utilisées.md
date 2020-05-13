@@ -7,6 +7,8 @@ L’utilisation de Node.js en tant que serveur web permet de traiter un gros vol
 Le nombre de librairies open-source disponibles permettant de réaliser des tâches bien plus facilement, avec une communauté énorme voir la plus grosse communauté actuellement. 
 Nous codons tous sur Visual Studio Code et celui-ci est basé sur Electron, une technologie elle-même basée sur Node.js
 
+####Avantages
+
 ## Front-end
 ### React JS
 Tout d'abord c'est du JS et cela nous permet d'être entre fullstack avec notre back qui est aussi du JS.
