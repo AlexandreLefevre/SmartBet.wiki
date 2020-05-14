@@ -51,33 +51,36 @@ Des liens vers les pages term&privacy et connexion sont présents.
 
 En tant qu’utilisateur, je veux recevoir un mail de vérification suite à mon enregistrement afin de pouvoir valider mon inscription sur le site et que quelqu’un d’autre n’utilise pas mon adresse mail. 
 
+pré-requis : US numéro 4.
+
 ## Priorité n°6 :
 
 En tant qu’utilisateur, je veux pouvoir rester connecter sur le site même si je navigue entre les différentes pages afin de ne pas devoir me reconnecter a chaque fois que je choisis de m’inscrire à un tournois ou d'aller modifier mes données personnelles. 
+
+pré-requis : US numéro 4.
 
 ## Priorité n°7 :
 
 En tant qu’utilisateur, je veux pouvoir modifier mes données personnelles (pseudo - ville - nom - prénom - date de naissance - description) afin de pouvoir faire évoluer mon profil.
 
-prérequis : être enregistré et connecté sur le site.
+prérequis : être enregistré et connecté sur le site. US numéro 4.
 
 ## Priorité n°8 :
 
 En tant qu’utilisateur, je veux pouvoir modifier mes données de jeux (jeux auquel je joue - niveau dans chacun des jeux - et mon rôle ou race pour ceux-ci) afin de pouvoir voir mon niveau sur mes différents jeux.
 
-prérequis : être enregistré et connecté sur le site.
+prérequis : être enregistré et connecté sur le site. US numéro 4.
 
 ## Priorité n°9 :
 
 En tant qu’utilisateur, je veux un lien vers le serveur discord du site afin de pourvoir communiquer avec les différents utilisateurs pour pouvoir trouver des camarades de jeux, partager des astuces et autre conseil.
 
 
-
-
 ## Priorité n°10 :
 
 En tant qu’utilisateur, je veux un onglet “tournois” qui affiche les tournois disponibles ainsi que la possibilité de choisir le jeu ou les jeux pour lesquels je veux voir les tournois afin de trouver le ou les tournois qui me correspondent.
 
+pré-requis : US numéro 11.
 
 ## Priorité n°11 :
 
@@ -107,18 +110,25 @@ L’utilisateur a le choix entre les nombres de participants suivant : 8-16-32-6
 
 En tant qu’utilisateur, je veux pouvoir m’inscrire et me désinscrire d’un tournoi afin de participer ou non à ce dernier.
 
+pré-requis : US numéro 11.
+
 ## Priorité n°13 :
 
 En tant qu’utilisateur, je veux pouvoir me rendre sur la page du tournoi auquel je participe afin de connaître mon adversaire dans l’arbre du tournoi.
+
+pré-requis : US numéro 10, 11, 12.
 
 ## Priorité n°14 :
 
 En tant qu’utilisateur, je veux pouvoir mettre les résultats de mes matchs dans un tournoi afin de pouvoir avancer dans celui-ci.
 
+pré-requis : US numéro 13.
 
 ## Priorité n°15 :
 
 En tant qu’utilisateur, je veux pouvoir visiter le profil d’un autre utilisateur du site afin de savoir les jeux auxquels il joue et son niveau sur ceux-ci.
+
+pré-requis : US numéro 8.
 
 ## Priorité n°16 :
 
@@ -136,10 +146,13 @@ En tant qu’utilisateur, je veux pouvoir contacter les modérateurs par mail(af
 
 En tant qu’utilisateur, je veux pouvoir supprimer mon compte à tout moment afin qu’on ne puisse pas me retrouver sur le site et que mes données soient effacées.
 
+pré-requis : US numéro 4.
+
 ## Priorité n°20 :
 
 En tant qu’utilisateur, je veux un onglet historique qui enregistre mes performances dans les différents tournois auquel j’ai participé afin de garder une trace et de constater une  éventuelle évolution dans mon niveau de jeu.
-.
+
+pré-requis : US numéro 4.
 
 ## Priorité n°21 :
 
