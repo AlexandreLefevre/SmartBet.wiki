@@ -5,9 +5,9 @@ Le monde du gaming est en pleine évolution, on peut même dire que ce monde a c
 
 Le besoin du client est donc le suivant :
 
-1. Un site web facile d'utilisation.
-2. La création de tournoi pour différent jeux qui sont compétitifs sur la scène mondiale. 
-3. Une partie "profil" pour chaque utilisateur reprenant son niveau sur les différents jeux.
+1. Un site web facile d'utilisation avec un design simple et clair.
+2. La création de tournoi pour différents jeux qui sont compétitifs sur la scène mondiale. 
+3. Une partie "profil" pour chaque utilisateur reprenant son niveau sur les différents jeux et des données personnelles.
 
 Le client avait parlé au lancement du projet qu'il souhaitait aussi avoir une partie "forum" mais celle-ci ne sera pas faite suite à un changement de sa part. 
 En effet, beaucoup de site web avec une communauté "gaming" font des discord pour celle-ci cela permet d'être en contact directement avec eux et ainsi de recevoir leurs avis et critiques directement. 
