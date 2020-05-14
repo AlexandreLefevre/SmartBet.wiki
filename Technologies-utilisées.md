@@ -1,4 +1,8 @@
 # Choix Technologiques
+
+Au début de ce projet nous n'avions aucune connaissance dans la majorité des langages proposés pour le réaliser. Nous avons donc décidés d'utiliser des langages qui sont en plein essor actuellement et choisir des langages en liens qui pourraient nous permettre pour notre futur de réaliser des programmes, app, site web avec ces langages.
+Nous sommes donc partis sur du FullStack JS avec React JS, Node.JS et mongoDB pour laquelle ses requêtes se font en JS.
+
 ## Back-end
 ### Node.js
 Node Js est du javascript et comme nous avons tous eu cours en Js lors de notre première année et relativement bien aimé nous nous sommes dits que cela serait parfait. L’utilisation de Node.js en tant que serveur web permet de traiter un gros volume de requêtes simultanément de manière efficace. Cela est du à sa conception asynchrone (modèle non bloquant) permettant d’éviter les attentes. Ainsi, plusieurs requêtes peuvent être lancées en parallèles. Et comme nous manipulons pas de grandes données un système single thread est parfait. 
