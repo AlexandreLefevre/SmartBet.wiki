@@ -1,6 +1,7 @@
 # Choix Technologiques
 
 Au début de ce projet nous n'avions aucune connaissance dans la majorité des langages proposés pour le réaliser. Nous avons donc décidés d'utiliser des langages qui sont en plein essor actuellement et choisir des langages en liens qui pourraient nous permettre pour notre futur de réaliser des programmes, app, site web avec ces langages.
+
 Nous sommes donc partis sur du FullStack JS avec React JS, Node.JS et mongoDB pour laquelle ses requêtes se font en JS.
 
 ## Back-end
