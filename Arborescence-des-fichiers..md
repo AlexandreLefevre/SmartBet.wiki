@@ -60,3 +60,4 @@ Nous retrouvons aussi le package-lock.json et package.json comme pour le fornt.
 
 Nous avons aussi un gitignore qui contient les différents fichiers qui ne doivent pas être mis sur le github. 
 
+![](https://scontent.fbru2-1.fna.fbcdn.net/v/t1.15752-9/96824795_168774477871912_8810089813819523072_n.png?_nc_cat=109&_nc_sid=b96e70&_nc_ohc=ZF69xj9jlEgAX8be8FR&_nc_ht=scontent.fbru2-1.fna&oh=fbbff7c9e9953712099e05c84ac11330&oe=5EE44995)
