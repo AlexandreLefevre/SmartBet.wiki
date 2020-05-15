@@ -24,6 +24,16 @@ https://www.npmjs.com/package/jsonwebtoken
 
 https://openclassrooms.com/fr/courses/1761931-securisez-vos-applications/5702477-apprivoisez-les-vulnerabilites-des-applications-et-leurs-consequences
 
+https://ant.design/
+
+https://mochajs.org/
+
+https://blog.logrocket.com/a-quick-and-complete-guide-to-mocha-testing-d0e0ea09f09d/
+
+http://dareid.github.io/chakram/jsdoc/module-chakram.html#.post
+
+https://www.chaijs.com/plugins/chai-http/
+
 ## Avantages Node Js
 
 https://www.smooth-code.com/articles/6-raisons-de-choisir-node-js
@@ -41,3 +51,13 @@ https://www.alioze.com/developpement-nodejs-2017
 https://www.ocsigroup.fr/blog/reactjs-vs-angular-quel-est-le-meilleur
 
 https://www.acseo.fr/6-raisons-daimer-reactjs
+
+## Avantages MongoDB
+
+https://fr.slideshare.net/mongodb/quand-utiliser-mongodb-et-quand-vous-en-passer
+
+https://www.supinfo.com/articles/single/4921-comparaison-mysql-mongodb
+
+https://le-datascientist.fr/mongodb-avantages-inconvenients
+
+https://www.next-decision.fr/editeurs-big-data/mongo-db
