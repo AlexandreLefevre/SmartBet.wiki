@@ -106,11 +106,13 @@ Le formulaire de création de tournois reprend un nom, le jeu choisi, le nombre 
 L’utilisateur a le choix entre les jeux suivant : starcraft2 - Rocket League - CSGO - League of Legend - Valorant.
 L’utilisateur a le choix entre les nombres de participants suivant : 8-16-32-64.
 
+prérequis : être enregistré et connecté sur le site. US numéro 4.
+
 ## Priorité n°12 :
 
 En tant qu’utilisateur, je veux pouvoir m’inscrire et me désinscrire d’un tournoi afin de participer ou non à ce dernier.
 
-pré-requis : US numéro 11.
+pré-requis : US numéro 11, être enregistré et connecté sur le site. US numéro 4.
 
 ## Priorité n°13 :
 
