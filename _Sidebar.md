@@ -16,6 +16,7 @@
  - [Repository git](https://github.com/AlexandreLefevre/SmartBet/wiki/Repository-git)
  - [Trello](https://github.com/AlexandreLefevre/SmartBet/wiki/Trello)
  - [Clockify](https://github.com/AlexandreLefevre/SmartBet/wiki/Clockify)
+ - [Communication client](https://github.com/AlexandreLefevre/SmartBet/wiki/Communication-client)
 
 # Backend
 
