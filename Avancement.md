@@ -1,8 +1,27 @@
+## Etat d'avancement 16 avril.
+
+Lors de ce coaching nous avons beaucoup de chose à présenter étant donné que nous avions pris du retard lors des premières semaines et suite à la situation actuelle (ce qui nous a impacté et nous avons du nous adapter ce qui n'a pas été facile pour tout le monde...). 
+
+Nous avons réalisé :
+* La création de tournoi est possible depuis le formulaire.
+* Une vérification d'email de l'utilisateur lors de son inscription.
+* On a implanté google analytics sur le site ce qui nous permettra de voir l'affluence sur celui-ci.
+* Mise en place de react redux.
+* Mise en place de la DB.
+* Mise en place du backend. 
+* Connexion au back pour les différents formulaires (connexion, création de compte, création tournoi). 
+
+Explications des différents outils utilisés pour le projet et le fonctionnement  et l'état du groupe actuel avec le Covid-19.
+
 ## Etat d'avancement 23 avril.
 
 Lors de cette semaine, nous avons réalisé différents points : 
 
-1. Nous avons réalisé le design de la page "profile" du user
+1. Nous avons réalisé le design de la page "profile" du user lui permettant de voir ses données et de les modifier.
+2. Modification du front pour la création de tournoi en ajustant quelques données qui ne s'envoyait pas bien.
+3. Nous avons mis JWToken et des cookies pour permettre de garder le user connecté lorsqu'il s'est connecté au site.
+
+Nous avons aussi réalisé nos différentes US nous les avons retravaillées pour qu'elles soient correctes et nous les avons remis dans l'ordre d'importance pour le coaching de la semaine. 
 
 ## Etat d'avancement 30 avril.
 
