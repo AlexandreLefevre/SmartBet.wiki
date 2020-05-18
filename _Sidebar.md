@@ -6,7 +6,7 @@
  - [Avancement](https://github.com/AlexandreLefevre/SmartBet/wiki/Avancement)
  - [Groupe](https://github.com/AlexandreLefevre/SmartBet/wiki/Groupe)
 
-# Analise
+# Analyse
 
  - [Besoin client](https://github.com/AlexandreLefevre/SmartBet/wiki/Besoin-Client)
  - [Backlog](https://github.com/AlexandreLefevre/SmartBet/wiki/Backlog)
