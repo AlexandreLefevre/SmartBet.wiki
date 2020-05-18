@@ -25,6 +25,7 @@
 # FrontEnd
 
  - [Technologies utilisées](https://github.com/AlexandreLefevre/SmartBet/wiki/Technologies-utilisées)
+ - [Design site](https://github.com/AlexandreLefevre/SmartBet/wiki/Design-site)
 
 # Testing
 
