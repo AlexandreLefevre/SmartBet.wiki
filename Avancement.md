@@ -64,3 +64,12 @@ Nous avons réalisé un rapport de sécurité pour identifier les menaces et dis
 Nous avons réalisé des tests unitaires sur la partie create account, login account, et create tournament, nous ne maîtrisons malheureusement pas encore tout des tests unitaires et avançons lentement pour chacun d'eux. Tout ceci réalisé via mocha.
 
 Nous avons connecté les pages donnéesJeux et updateProfile de l'utilisateur il peut dés lors mettre à jour ses données et celle-ci sont bien enregistrées, nous avons encore un fix à faire au niveau des données envoyées via la page profile car si l'utilisateur ne remplit pas les champs cela renvoie des strings vides. 
+
+## Etat d'avancement 14 mai.
+
+Nous avons avancé sur l'affichage des tournois cela n'est pas encore opérationnel mais nous avançons bien. 
+
+Nous avons préparé les différents points que nous voudrions valider pour le projet dans le tableau excel :
+2.1, 2.2, 2.3, 2.4, 3.2, 3.3, 3.4, 4.1, 4.2, 4.6, 5.1, 5.3, 5.4. 
+
+Nous avons aussi retravaillé notre wiki pour réaliser notre rapport final.
