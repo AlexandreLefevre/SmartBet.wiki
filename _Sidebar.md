@@ -1,0 +1,33 @@
+# Général
+
+[home](https://github.com/AlexandreLefevre/SmartBet/wiki)
+[Mesure des metrcs](https://github.com/AlexandreLefevre/SmartBet/wiki/Mesure-des-metrics)
+[Sources](https://github.com/AlexandreLefevre/SmartBet/wiki/Source)
+[Avancement](https://github.com/AlexandreLefevre/SmartBet/wiki/Avancement)
+[Groupe](https://github.com/AlexandreLefevre/SmartBet/wiki/Groupe)
+
+# Analise
+
+[Besoin client](https://github.com/AlexandreLefevre/SmartBet/wiki/Besoin-Client)
+[Backlog](https://github.com/AlexandreLefevre/SmartBet/wiki/Backlog)
+
+# Collaboration
+
+[Repository git](https://github.com/AlexandreLefevre/SmartBet/wiki/Repository-git)
+[Trello](https://github.com/AlexandreLefevre/SmartBet/wiki/Trello)
+[Clockify](https://github.com/AlexandreLefevre/SmartBet/wiki/Clockify)
+
+# Backend
+
+[Technologies utilisées](https://github.com/AlexandreLefevre/SmartBet/wiki/Technologies-utilisées)
+[Arborescence des fichiers](https://github.com/AlexandreLefevre/SmartBet/wiki/Arborescence-des-fichiers)
+
+# FrontEnd
+
+[Technologies utilisées](https://github.com/AlexandreLefevre/SmartBet/wiki/Technologies-utilisées)
+
+# Testing
+
+# Sécurité
+
+[Sécurité](https://github.com/AlexandreLefevre/SmartBet/wiki/Sécurité)
