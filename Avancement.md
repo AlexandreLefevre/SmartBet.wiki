@@ -1,6 +1,10 @@
+## Etat d'avancement 26 mars.
+
+
+
 ## Etat d'avancement 16 avril.
 
-Lors de ce coaching nous avons beaucoup de chose à présenter étant donné que nous avions pris du retard lors des premières semaines et suite à la situation actuelle (ce qui nous a impacté et nous avons du nous adapter ce qui n'a pas été facile pour tout le monde...). 
+Lors de ce coaching nous avons beaucoup de chose à présenter étant donné que nous avions pris du retard lors des premières semaines et suite à la situation actuelle (ce qui nous a impacté et nous avons du nous adapter ce qui n'a pas été facile pour tout le monde...) mais avec Pâques nous nous sommes bien rattrapés. 
 
 Nous avons réalisé :
 * La création de tournoi est possible depuis le formulaire.
@@ -11,7 +15,8 @@ Nous avons réalisé :
 * Mise en place du backend. 
 * Connexion au back pour les différents formulaires (connexion, création de compte, création tournoi). 
 
-Explications des différents outils utilisés pour le projet et le fonctionnement  et l'état du groupe actuel avec le Covid-19.
+Explications des différents outils utilisés pour le projet et le fonctionnement.
+Trello, clockify, github Desktop, discord.
 
 ## Etat d'avancement 23 avril.
 
