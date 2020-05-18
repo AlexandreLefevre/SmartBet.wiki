@@ -1,6 +1,14 @@
 ## Etat d'avancement 26 mars.
 
+Lors de ce coaching nous nous sommes un peu repris en main suite aux dernières semaines nous avons enfin de nouveau avancé sur le projet.
 
+* Mise en place de la DB.
+* Mise en place du backend. 
+* Connexion au back pour les différents formulaires (connexion, création de compte, création tournoi). 
+* On a implanté google analytics sur le site ce qui nous permettra de voir l'affluence sur celui-ci.
+
+Nous nous sommes malheureusement pas encore penché sur l'API rest à cause de notre retard et celle-ci n'est pas encore possible d'être mise en place. 
+Mais nous sommes contents car nous nous remettons lentement dans le projet suite à la situation actuelle avec le coronavirus certaines personnes du groupe ont eu du mal mais nous sommes en bonne voix.
 
 ## Etat d'avancement 16 avril.
 
@@ -9,11 +17,9 @@ Lors de ce coaching nous avons beaucoup de chose à présenter étant donné que
 Nous avons réalisé :
 * La création de tournoi est possible depuis le formulaire.
 * Une vérification d'email de l'utilisateur lors de son inscription.
-* On a implanté google analytics sur le site ce qui nous permettra de voir l'affluence sur celui-ci.
 * Mise en place de react redux.
-* Mise en place de la DB.
-* Mise en place du backend. 
-* Connexion au back pour les différents formulaires (connexion, création de compte, création tournoi). 
+
+Nous avons aussi réalisé un début d'affichage de la page tournoi et surtout la création de ceux-ci.
 
 Explications des différents outils utilisés pour le projet et le fonctionnement.
 Trello, clockify, github Desktop, discord.
