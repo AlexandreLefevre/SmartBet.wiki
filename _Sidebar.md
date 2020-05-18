@@ -20,7 +20,7 @@
 # Backend
 
  - [Technologies utilisées](https://github.com/AlexandreLefevre/SmartBet/wiki/Technologies-utilisées)
- - [Arborescence des fichiers](https://github.com/AlexandreLefevre/SmartBet/wiki/Arborescence-des-fichiers)
+ - [Arborescence des fichiers](https://github.com/AlexandreLefevre/SmartBet/wiki/Arborescence-des-fichiers.)
 
 # FrontEnd
 
