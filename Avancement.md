@@ -1,3 +1,18 @@
+## Etat d'avancement 5 mars.
+
+Nous avons réalisé une description textuelle du projet avec les différentes technologies que nous allons utilisé pour le projet ainsi que les différents outils que nous utiliserons pour mener à bien celui-ci.
+
+## Etat d'avancement 12 mars.
+
+Nous avons avancé sur le front du site web mais sans backend ni DB.
+Un design est proposé pour le site avec un header, footer, et différentes pages. 
+
+Nous avons cependant rien à proposer niveau coaching backend mais nous avons retravaillé nos US déjà présenté la semaine précédente. 
+
+## Etat d'avancement 19 mars. 
+
+Nous avons rencontré quelques soucis suite au début du confinement (problème de santé dans le groupe), nous n'avons donc pas présenté cette séance et pas avancé.
+
 ## Etat d'avancement 26 mars.
 
 Lors de ce coaching nous nous sommes un peu repris en main suite aux dernières semaines nous avons enfin de nouveau avancé sur le projet.
