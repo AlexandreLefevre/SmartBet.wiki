@@ -1,3 +1,9 @@
+## Etat d'avancement 23 avril.
+
+Lors de cette semaine, nous avons réalisé différents points : 
+
+1. Nous avons réalisé le design de la page "profile" du user
+
 ## Etat d'avancement 30 avril.
 
 Comparé à la semaine dernière nous avons finalisé les pages pour permettre à l'utilisateur de mettre ses données à jour. Cependant celles-ci ne sont pas reliés à la db mais nous captons bien les données à envoyer.
