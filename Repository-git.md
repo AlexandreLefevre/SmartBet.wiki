@@ -1,18 +1,18 @@
-En se qui concerne l'utilisation  du repository git, chacun des membres de notre groupe a push régulièrement sur le github. Que cela soit à la fin d'une journée de travail ou simplement lorsque une User story à été finalisée.
+En ce qui concerne l'utilisation du repository git, chacun des membres de notre groupe a réalisé des pushs régulièrement sur le github. Que cela soit à la fin d'une journée de travail ou simplement lorsque une User story a été finalisée, nous avons essayé de réalisé ces pushs de la manière la plus fréquente même si parfois nous oublions de push ce que nous avions fait.
 
-Pour facilité l'utilisation de  git  chez chacun des membres de notre groupe nous avons utilisé github desktop. Un outil qui nous permet de facilement récupérer la dernière version  du projet uploadée ainsi que de facilement pouvoir commit nos ajouts sur le github. 
+Pour facilité l'utilisation de git, chacun des membres de notre groupe a utilisé github desktop. Un outil qui nous permet de facilement récupérer la dernière version du projet uploadée par les membres du groupe et cela nous permettait également de facilement pouvoir commit nos ajouts sur le github. 
 
 ![dessktop](https://github.com/GillesTimothy/timot/blob/master/githubD.PNG)
 
 ## workflow
 
-Lors de la réalisation de se projet nous n'avons  pas spécialement utilisé de branche parallèle pour la mise au point de nos différente fonctionnalité. Nous travaillions tous sur la branche principal.
+Lors de la réalisation de ce projet nous n'avons pas spécialement utilisé de branche parallèle pour la mise au point de nos différentes fonctionnalités. Nous avons uniquement travaillé sur la branche principal "master".
 
-Nous n'avons pas souhaiter utilisé de branche parallèle lors de se projet simplement pour que toute les personnes du groupe puissent toujours voir la dernière version du projet avec toute les fonctionnalité implémentées. De sorte que chacun puisse travailler sur toute les partie du projet et aider ses camarades.
+Nous n'avons pas souhaité utiliser de branches parallèles lors de ce projet simplement pour que toutes les personnes du groupe puissent toujours voir la dernière version du projet avec toutes les fonctionnalité implémentées. De sorte que chacun puissent travailler sur toutes les parties du projet et aider ses camarades à tout moment.
 
-Cette manière de travaillé ne nous a aucunement posé problème au cours de notre projet. Notre groupe étant assez restrain (3 personne) nous n'avons pas rencontré d conflit lors de nos push sur le github.
+Cette manière de travaillée ne nous a aucunement posé problème au cours de notre projet. Notre groupe étant assez restreint (3 personnes) nous n'avons pas rencontré de conflit lors de nos pushs sur le github. Cependant, nous nous rendons bien compte que pour travaillé dans une entreprise ou autre il nous faudra utiliser différentes branches dans le github pour que tout soit plus clair et bien divisé.
 
-Pour améliorer la productivité de notre équipe nous nous sommes réparti les différents points a mettre en place lors de réunion hebdomadaire pendant lesquelles nous utilisions des outils tel que trello pour identifier les différents points qu'il reste à implémenter dans le projet. 
+Pour améliorer la productivité de notre équipe nous nous sommes répartis les différents points à mettre en place lors de réunions hebdomadaire pendant lesquelles nous utilisions des outils tel que trello pour identifier les différents points qu'il reste à implémenter dans le projet. 
 
 
 
