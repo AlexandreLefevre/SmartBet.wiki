@@ -1,0 +1,1 @@
+Utilisation de l'outils Google Analitics permettant de surveiller l'activité de  notre site web.
