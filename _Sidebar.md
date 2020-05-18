@@ -1,6 +1,6 @@
 # Général
 
- - [home](https://github.com/AlexandreLefevre/SmartBet/wiki)
+ - [Home](https://github.com/AlexandreLefevre/SmartBet/wiki)
  - [Mesure des metrcs](https://github.com/AlexandreLefevre/SmartBet/wiki/Mesure-des-metrics)
  - [Sources](https://github.com/AlexandreLefevre/SmartBet/wiki/Source)
  - [Avancement](https://github.com/AlexandreLefevre/SmartBet/wiki/Avancement)
