@@ -6,6 +6,7 @@
  - [Avancement](https://github.com/AlexandreLefevre/SmartBet/wiki/Avancement)
  - [Groupe](https://github.com/AlexandreLefevre/SmartBet/wiki/Groupe)
  - [Conclusion personnelle](https://github.com/AlexandreLefevre/SmartBet/wiki/Conclusion-personnelle)
+ - [BONUS](https://github.com/AlexandreLefevre/SmartBet/wiki/BONUS)
 
 # Analyse
 
