@@ -1,0 +1,1 @@
+# Création du serveur discord RivalGaming
