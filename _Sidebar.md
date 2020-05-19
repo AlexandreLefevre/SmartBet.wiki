@@ -27,6 +27,7 @@
 
  - [Technologies utilisées](https://github.com/AlexandreLefevre/SmartBet/wiki/Technologies-utilisées)
  - [Design site](https://github.com/AlexandreLefevre/SmartBet/wiki/Design-site)
+ - [Page dynamique](https://github.com/AlexandreLefevre/SmartBet/wiki/Page-dynamique)
 
 # Testing
 
