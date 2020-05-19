@@ -48,4 +48,4 @@ Négatifs :
 * Pas de clefs étrangères, cela nous oblige à contrôler l'intégrité des données dans la couche application.
 * À cause de la dénormalisation, on est exposé à la redondance.
 
-Mongo db est une base de données NoSQL orientés documents.
+Mongo db est une base de données NoSQL orientés documents. Il n'y a pas d'association de clé à une valeur mais à un document. Ce document dont la structure est libre. Nous avons choisit une base de données orienté document justement pour la souplesse de leur structure. Nous n'avons pas besoin de pré-structuré toutes les données, nous pouvons simplement créer de nouvelles collection afin  d'y mettre des élément de type JSON.
