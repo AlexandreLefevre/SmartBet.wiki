@@ -47,3 +47,5 @@ Avantages :
 Négatifs : 
 * Pas de clefs étrangères, cela nous oblige à contrôler l'intégrité des données dans la couche application.
 * À cause de la dénormalisation, on est exposé à la redondance.
+
+Mongo db est une base de données NoSQL orientés documents.
