@@ -34,10 +34,9 @@ La communauté qui utilise react.js est énorme et en cas de besoin on peut trou
 
 ## DB
 ### MongoDB
-Modèle de données basé sur des documents la recherche de ceux-ci et dans ceux-ci se fait assez aisément et rapidement.
-Duplication directe, mongoDB est simple à initialiser. 
+Mongo db est une base de données NoSQL orientée documents. Il n'y a pas d'association de clé à une valeur mais à un document. Ce modèle de données basé sur des documents rend la recherche de ceux-ci et dans ceux-ci de façon assez aisé et rapide. Nous avons choisi une base de données orientée document justement pour la souplesse de sa structure. Nous n'avons pas besoin de pré-structurer toutes les données, nous pouvons simplement créer de nouvelles collections afin d'y mettre des éléments de type JSON.
 Disponible en permanence et analyse des données en temps réel de la base de données pendant les chargements.
-MongoDB a une grosse communauté qui augmente de jour en jour et il est de plus en plus aisé d'avoir de la doc dessus et de prendre en main la bdd (OpenSource).
+MongoDB a une grosse communauté qui augmente de jours en jours et il est de plus en plus simple d'avoir de la doc dessus et de prendre en main la bdd (OpenSource). Duplication directe, mongoDB est simple à initialiser. 
 
 Avantages :
 * la console mongo exécute du code JavaScript, ce qui est pratique pour insérer des données avec des fonctions JavaScript.
@@ -47,5 +46,3 @@ Avantages :
 Négatifs : 
 * Pas de clefs étrangères, cela nous oblige à contrôler l'intégrité des données dans la couche application.
 * À cause de la dénormalisation, on est exposé à la redondance.
-
-Mongo db est une base de données NoSQL orientés documents. Il n'y a pas d'association de clé à une valeur mais à un document. Ce document dont la structure est libre. Nous avons choisit une base de données orienté document justement pour la souplesse de leur structure. Nous n'avons pas besoin de pré-structuré toutes les données, nous pouvons simplement créer de nouvelles collection afin  d'y mettre des élément de type JSON.
