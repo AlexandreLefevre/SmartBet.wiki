@@ -1,6 +1,6 @@
 # Mise en place d'un serveur discord RivalGaming
 
-Nous avons créer un serveur discord "RivalGaming" ainsi qu'un logo de serveur.
+Nous avons créé un serveur discord "RivalGaming" afin que la communauté qui créent des tournois puissent se parler en message privé, général, ainsi qu'en vocal. Nous avons choisis cette option car nous trouvons sa plus efficace qu'un forum vu que les joueurs ont besoin de parler en vocal quand ils jouent au même jeux.
 
 ![](https://media.discordapp.net/attachments/586906557267050498/712621112349032468/didu3.PNG)
 
@@ -11,7 +11,7 @@ Ensuite, dès qu'un utilisateur rejoins le discord via une invitation (trouvable
 Quand l'utilisateur accepte le règlement, le bot lui octroi automatiquement le rôle de "Membres" qui lui permet d'avoir accès à tous les salons vocaux et textuels du serveur.
 ![](https://media.discordapp.net/attachments/586906557267050498/712620213887303771/didu.PNG)
 
-Un autre bot MEE6 souhaite la bienvenue à tous les nouveaux utilisateurs après qu'il ait validé le règlement.
+Un autre bot MEE6 souhaite la bienvenue à tous les nouveaux utilisateurs après qu'il ai validé le règlement.
 
 ![](https://media.discordapp.net/attachments/586906557267050498/712625712208805928/didu6.PNG)
 
