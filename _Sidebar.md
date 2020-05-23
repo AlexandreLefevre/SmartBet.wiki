@@ -28,7 +28,7 @@
  - [Technologies utilisées](https://github.com/AlexandreLefevre/SmartBet/wiki/Technologies-utilisées)
  - [Arborescence des fichiers](https://github.com/AlexandreLefevre/SmartBet/wiki/Arborescence-des-fichiers.)
  - [Documentation des l'API Rest]
- - [Diagramme DB]
+ - [Diagramme DB](https://github.com/AlexandreLefevre/SmartBet/wiki/Diagramme-DB)
  - [Configuration server]
 
 # FrontEnd
