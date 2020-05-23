@@ -8,7 +8,7 @@ Sur une première page  'vue d'ensemble', nous avons la possibilité de voir la 
 
 ![1](https://github.com/GillesTimothy/timot/blob/master/1.png)
 
-Nous pouvons également voir la localisation de nos différents utilisateurs, pour  voir si le site s'exporte dans le monde. Que cela soit la localisation dans le pays ou plus largement dans le monde. On pourra notamment utiliser cette fonctionnalité pour intégré une possibilité de changer la langue du site en fonction des pays dans lesquelles ont retrouvé des utilisateurs.
+Nous pouvons également voir la localisation de nos différents utilisateurs, pour  voir si le site s'exporte dans le monde. Que cela soit la localisation dans le pays ou plus largement dans le monde. On pourra notamment utiliser cette fonctionnalité pour intégré une possibilité de changer la langue du site en fonction des pays dans lesquelles ont retrouve des utilisateurs.
 
 On peut voir que cela est fonctionnel car notre client français s'est déjà connecté sur le site pour en tester les différentes fonctionnalités.
 
