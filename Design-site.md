@@ -17,7 +17,17 @@ Nous avons décidé de travailler avec un design simple, structuré et logique. 
 ## Différents principes UX que nous avons mis en place pour notre design
 
  - Répondre aux besoins de l'utilisateur
+
+L'utilisateur a la possibilité de créer un tournois facilement en remplissant un formulaire reprenant un nom, la date, le jeu, le nombre de participant ainsi qu'une description.
+
+![tournoiss](https://github.com/GillesTimothy/timot/blob/master/tournois.PNG)
+
  - Similitude avec les sites que l'utilisateur a l'habitude d'utiliser
+
+On retrouve comme dans la plupart des site un header reprenant les différentes page de l'application web, tel que facebook. Où l'on  retrouve également un menu déroulant pour le profil avec l'historique, le bouton déconnexion etc.
+
+![facebook](https://github.com/GillesTimothy/timot/blob/master/Capture.PNG)
+
  - Site utilisable par le plus de personne possible
 
 ![couleur](https://github.com/GillesTimothy/timot/blob/master/Capture%20d%E2%80%99%C3%A9cran%20(63).png)
@@ -25,5 +35,8 @@ Nous avons décidé de travailler avec un design simple, structuré et logique. 
 La couleur bleu permettant de mieux se retrouver dans le menu en cas de problème de vue.
 
  - La simplicité plutôt que l'encombrement.
+
+Nous avons décidé de ne pas encombrer nos pages et de garder un design  simple, épuré et moderne.
+
  - Utilisation d'un langage simple dans nos textes.
 
