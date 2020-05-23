@@ -1,9 +1,9 @@
 ## par Cyril Tongres
-###résumé
-###conclusion
+### résumé
+### conclusion
 ## par Timothy Gilles
-###résumé
-###conclusion
+### résumé
+### conclusion
 ## par Alexandre Lefèvre
-###résumé
-###concluion
+### résumé
+### concluion
