@@ -84,6 +84,6 @@ L'erreur renvoyé sera une 404.
 
 ### Test coverage
 
-![] (https://media.discordapp.net/attachments/712410725108285482/713734645874688122/testcoverage.PNG)
+![](https://media.discordapp.net/attachments/712410725108285482/713734645874688122/testcoverage.PNG)
 
 Nous avons ici le résultat de notre code coverage dans les exemples ci-dessus nous vous avons montré nos tests unitaires basé sur notre API et les différentes fonctionnalités post, get mais nous réalisons aussi des put et autre test. 
