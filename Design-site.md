@@ -40,3 +40,5 @@ Nous avons décidé de ne pas encombrer nos pages et de garder un design  simple
 
  - Utilisation d'un langage simple dans nos textes.
 
+![texte](https://github.com/GillesTimothy/timot/blob/master/texte.PNG)
+
