@@ -26,6 +26,7 @@
  - [Arborescence des fichiers](https://github.com/AlexandreLefevre/SmartBet/wiki/Arborescence-des-fichiers.)
  - [Documentation des l'API Rest]
  - [Diagramme DB]
+ - [Configuration server]
 
 # FrontEnd
 
