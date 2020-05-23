@@ -17,13 +17,19 @@ Librairie de test en javascript, une extension de chai qui va nous permettre de 
 
 ## Exemple de test unitaire 
 
-### création de tournois 
+### création de tournoi
 
 ![](https://media.discordapp.net/attachments/712410725108285482/713664785971019816/create_tournoi.PNG)
 ![](https://cdn.discordapp.com/attachments/712410725108285482/713664799803703366/create_tournoi_fail.PNG)
+
+### création de compte
+
 ![](https://media.discordapp.net/attachments/712410725108285482/713664864769540126/post_create_account.PNG)
 ![](https://media.discordapp.net/attachments/712410725108285482/713664876190498878/post_succes_create_account.PNG)
 ![](https://media.discordapp.net/attachments/712410725108285482/713664811032117278/fail_create_account_email_pseudo.PNG)
+
+### connexion au site 
+
 ![](https://media.discordapp.net/attachments/712410725108285482/713664853700771860/login_OK.PNG)
 ![](https://media.discordapp.net/attachments/712410725108285482/713664820586741880/get_login_emailveridy.PNG)
 ![](https://media.discordapp.net/attachments/712410725108285482/713664831361777674/get_login_fail_email.PNG)
