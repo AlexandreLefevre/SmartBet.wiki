@@ -12,6 +12,7 @@
 
  - [Besoin client](https://github.com/AlexandreLefevre/SmartBet/wiki/Besoin-Client)
  - [Backlog](https://github.com/AlexandreLefevre/SmartBet/wiki/Backlog)
+ - [Arch. et fonct.](https://github.com/AlexandreLefevre/SmartBet/wiki/Arch.-et-fonct.)
 
 # Collaboration
 
