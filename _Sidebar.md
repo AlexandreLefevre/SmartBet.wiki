@@ -7,13 +7,14 @@
  - [Groupe](https://github.com/AlexandreLefevre/SmartBet/wiki/Groupe)
  - [Conclusion personnelle](https://github.com/AlexandreLefevre/SmartBet/wiki/Conclusion-personnelle)
  - [BONUS (Serveur Discord)](https://github.com/AlexandreLefevre/SmartBet/wiki/BONUS--(Serveur-Discord))
+ - [Manuel installation]
 
 # Analyse
 
  - [Besoin client](https://github.com/AlexandreLefevre/SmartBet/wiki/Besoin-Client)
  - [Backlog](https://github.com/AlexandreLefevre/SmartBet/wiki/Backlog)
  - [Arch. et fonct.](https://github.com/AlexandreLefevre/SmartBet/wiki/Arch.-et-fonct.)
- - [diagramme classe]
+ - [Diagramme classe]
 
 # Collaboration
 
