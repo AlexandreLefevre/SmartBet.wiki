@@ -109,7 +109,7 @@ Aucune données n'est accèssible en front -> tout en  backend.
 
 # Base de Données
 
-Il s'agit de la partie la plus importante niveau sécurité de notre projet, car nous récupérons et stockons des  info personnel de nos utilisateurs et devons leur certifier que ces données soient protégées.
+**Il s'agit de la partie la plus importante niveau sécurité de notre projet, car nous récupérons et stockons des  info personnel de nos utilisateurs et devons leur certifier que ces données soient protégées.**
 
 ### vulnérabilités et menaces: 
 `déni de service`
