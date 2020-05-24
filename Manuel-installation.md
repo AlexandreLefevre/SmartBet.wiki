@@ -19,7 +19,7 @@
 
 2. installation des modules
 
-depuis le terminal dans visual studio code.
+Depuis le terminal dans visual studio code.
 
 `npm install`
 
