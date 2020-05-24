@@ -1,25 +1,25 @@
 ## Présentation architecture
 
-L'architecture du site est assez basique, on retrouve un menu dans le haut de la page qui permet de se rendre dans les différents onglet du site.
+L'architecture du site est assez basique et simple d'utilisation, on retrouve un menu dans le haut de la page qui permet de se rendre dans les différents onglet du site.
 
 ![archi](https://github.com/GillesTimothy/timot/blob/master/archi.PNG)
 
 A chaque onglet correspond une section de notre site.
-* home : présentation du site et de ses fonctionnalité.
-* communauté : information concernant la communauté discord reliée au projet.
+* accueil : présentation du site et de ses fonctionnalités.
+* communauté : information concernant la communauté et du discord reliée au projet.
 * tournois : création et affichage des tournois créés sur le site.
 * connexion/enregistrement : création d'un compte utilisateur et connexion.
 * profil : données personnel de l'utilisateur (info personnelle-jeux-historique de tournois).
 
 ## Fonctionnement du site 
 
-Afin de profiter de toutes les fonctionnalités mise à disposition de l'utilisateur, il est nécessaire de s'enrregistré sur le site. Dès lors, vous aurez accès au menu permettant la création de vos propres tournois ainsi que la possibilité de rejoindre des tournois créés.
+Afin de profiter de toutes les fonctionnalités mises à disposition de l'utilisateur, il est nécessaire de s'enregistrer sur le site. Dès lors, vous aurez accès au menu permettant la création de vos propres tournois ainsi que la possibilité de rejoindre des tournois créés.
 
 ![enrg](https://github.com/GillesTimothy/timot/blob/master/enregsitrement.PNG)
 
 Une fois enregistré sur le site vous pourrez naviguer entre les différentes pages du site sans aucune restrictions.
 
-La page communauté du site reprend un lien qui vous permettra de rejoindre notre communauté discord. Celle ci nous permettra d'avoir un canal de discution pour les utilisateurs. Plus d'information dans l'onglet de notre wiki.
+La page communauté du site reprend un lien qui vous permettra de rejoindre notre communauté discord. Celle ci nous permettra d'avoir un canal de discussion pour les utilisateurs. Plus d'information dans l'onglet de notre wiki.
 
 ![commu](https://github.com/GillesTimothy/timot/blob/master/commu.PNG)
 
@@ -33,9 +33,9 @@ L'utilisateur a la possibilité d'afficher les tournois en fonction du jeu auque
 Création de tournois : 
 ![creation](https://github.com/GillesTimothy/timot/blob/master/tournois.PNG)
 
-Lors de la création d'u tournois, l'utilisateur doit renseigner un nom, le jeu sur lequel se déroulera le tournois, un nombre de participant, une date ainsi qu'une description.
+Lors de la création d'un tournoi, l'utilisateur doit renseigner un nom(unique), le jeu sur lequel se déroulera le tournoi, un nombre de participant, une date ainsi qu'une description.
 
-Une fois le nombre de participant nécessaire pour le tournois atteint, les joueurs auront accès à une nouvelle page...
+Une fois le nombre de participant nécessaire pour le tournoi atteint, les joueurs auront accès à une nouvelle page avec l'arbre du tournoi.
 
 Pour finir, nous retrouvons également un menu profil. Reprenant les information personnel de l'utilisateur. Il se compose de 3 sous menu (profil - données jeux - historique).
 
@@ -57,7 +57,7 @@ L'historique reprend l'ensemble des tournois auquel l'utilisateur a participé, 
 
 ![histo](https://github.com/GillesTimothy/timot/blob/master/Capture%20d%E2%80%99%C3%A9cran%20(63).png)
 
-Les pages profils et données jeux sont modifiable en fonction des changement dans la vie de l'utilisateur, que cela soit pour son lieu de domicile ou son classement dans un jeu vidéo.
+Les pages profils et données jeux sont modifiables en fonction des changement dans la vie de l'utilisateur, que cela soit pour son lieu de domicile ou son classement dans un jeu vidéo.
 
 ## Techniques de déploiement
 
