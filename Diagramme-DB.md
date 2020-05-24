@@ -31,7 +31,7 @@
  - name: String.
  - nbr_participants_max: int.
  - jeux: String.
- - [division]
+ - division: Array.
  - description: String.
  - auteur: String.
- - [{participants}]
+ - participants: Array d'objet.(id des utilisateurs)
