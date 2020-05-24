@@ -49,5 +49,5 @@ Le lien entre les 2 collections se fait via les utilisateurs.
 Dans tournois nous n'utilisons que l'id de l'utilisateur pour avoir un minimum de données et dès lors optimiser notre base de données.
 
 lien entité-association : 
-1. 1 et 1 seul user peux être auteur d'un tournois.
-2. Plusieurs users peuvent être participants d'un tournois.
+ - 1 et 1 seul user peux être auteur d'un tournois.
+ - Plusieurs users peuvent être participants d'un tournois.
