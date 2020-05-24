@@ -2,6 +2,7 @@
 
 ![](https://cdn.discordapp.com/attachments/712412081152065607/713880062344167495/schemadb.PNG)
 
+## User
 - email: unique, String.
 - password: String.
 - pseudo : String, unique.
@@ -25,3 +26,12 @@
 - divisionCSGO: String.
 - joueurRL: Boolean.
 - divisionRL: String.
+
+## Tournois
+ - name: String.
+ - nbr_participants_max: int.
+ - jeux: String.
+ - [division]
+ - description: String.
+ - auteur: String.
+ - [{participants}]
