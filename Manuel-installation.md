@@ -19,6 +19,8 @@
 
 2. installation des modules
 
+depuis le terminal dans visual studio code.
+
 `npm install`
 
 ## Mise en place de la bdd
