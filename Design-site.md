@@ -18,6 +18,8 @@ Nous avons décidé de travailler avec un design simple, structuré et logique. 
 
  - Répondre aux besoins de l'utilisateur
 
+La fonctionnalité première de notre  site est la création de tournois et la possibilité pour l'utilisateur de rejoindre un tournois sur le jeu de son choix. Nous avons donc voulu répondre à se besoin.
+
 L'utilisateur a la possibilité de créer un tournois facilement en remplissant un formulaire reprenant un nom, la date, le jeu, le nombre de participant ainsi qu'une description.
 
 ![tournoiss](https://github.com/GillesTimothy/timot/blob/master/tournois.PNG)
