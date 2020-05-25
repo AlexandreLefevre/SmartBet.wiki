@@ -1,10 +1,16 @@
 ## tournois.js
 
+### exemple
+...
+
 ![apidoc1](https://cdn.discordapp.com/attachments/712410725108285482/714504284623863808/apidoc.PNG)
 
 ![api1](https://cdn.discordapp.com/attachments/712410725108285482/714504300381995028/api.PNG)
 
 ## user.js
+
+### exemple
+...
 
 ![apidoc2](https://cdn.discordapp.com/attachments/712410725108285482/714505471205310464/apidoc2.PNG)
 
@@ -17,6 +23,7 @@
  - path: Le chemin
  - title: Un simple titre
 
+## Explication
 ### @apiName
 `@apiName name`
 
