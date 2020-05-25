@@ -1,5 +1,5 @@
 # GET Profil
-![](https://cdn.discordapp.com/attachments/712410324325630033/714504141694566490/postman2.PNG)
+![](https://media.discordapp.net/attachments/712410324325630033/714504132853104640/postman1.PNG?width=1195&height=671)
 Grâce à une adresse mail ainsi que son mot de passe, on teste l'api afin de voir si elle nous renvoie toutes les informations de la table user de cet utilisateur.
 # Put Profil
 ![](https://media.discordapp.net/attachments/712410324325630033/714509482562158712/postman6.PNG?width=1442&height=582)
