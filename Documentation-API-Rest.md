@@ -16,6 +16,7 @@
 
 ![api2](https://cdn.discordapp.com/attachments/712410725108285482/714505489094017124/api2.PNG)
 
+## Explication
 ### @api
 `@api {method} path [title]`
 
@@ -23,7 +24,6 @@
  - path: Le chemin
  - title: Un simple titre
 
-## Explication
 ### @apiName
 `@apiName name`
 
