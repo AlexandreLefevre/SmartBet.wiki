@@ -11,9 +11,46 @@
 ![api2](https://cdn.discordapp.com/attachments/712410725108285482/714505489094017124/api2.PNG)
 
 ### @api
+`@api {method} path [title]`
+
+ - method: DELETE, GET, POST, PUT
+ - path: Le chemin
+ - title: Un simple titre
+
 ### @apiName
+`@apiName name`
+
+Définit le nom du bloc de documentation de méthode.
 ### @apiGroupe
+`@apiGroup name`
+
+Définit à quel groupe appartient le bloc de documentation de méthode.
 ### @apiParam
+`@apiParam [(group)] [{type}] [field=defaultValue] [description]`
+
+Décrit un paramètre transmis à votre méthode API.
+
+ - group: Tous les paramètres seront regroupés par ce nom. Sans groupe, le paramètre par défaut est défini.
+ - type: {Boolean}, {Number}, {String}, {Object}, {String[]} (array of strings), ...
+ - field: Nom de domaine ( optionnel ).
+ - description: description.
+
 ### @apiError
+`@apiError [(group)] [{type}] field [description]`
+
+ - group: Tous les paramètres seront regroupés par ce nom. Sans groupe, l'erreur par défaut 4xx est définie.
+ - field: Identifiant de retour (code d'erreur renvoyé).
+
 ### @apiSucces
+`@apiSuccess [(group)] [{type}] field [description]`
+
+ - group: Tous les paramètres seront regroupés par ce nom. Sans groupe, le Success 200 par défaut est défini.
+ - field: Identifiant de retour (code de réussite renvoyé).
+
 ### @apiSuccesExample
+`@apiSuccessExample [{type}] [title]
+                   example`
+
+ - type: Format de réponse.
+ - title: Titre court pour l'exemple.
+ - example: Exemple détaillé, possibilité de plusieurs lignes.
