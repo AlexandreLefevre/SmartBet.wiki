@@ -17,7 +17,7 @@ création d'un compte utilisateur avec les paramètres suivant ( email - mot de 
 
  - erreur si les mots de passe ne correspondent pas.
  - erreur si l'email ou le pseudo sont déjà utilisés.
- - renvoit 'account created' en cas de succès.
+ - renvoit `account created` en cas de succès.
 
 ![apidoc2](https://cdn.discordapp.com/attachments/712410725108285482/714505471205310464/apidoc2.PNG)
 
