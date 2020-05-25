@@ -40,6 +40,7 @@
 # Testing
 
  - [Test unitaire](https://github.com/AlexandreLefevre/SmartBet/wiki/Test-unitaire)
+ - [Test Api Postman](https://github.com/AlexandreLefevre/SmartBet/wiki/Test-Api-Postman)
 
 # Sécurité
 
