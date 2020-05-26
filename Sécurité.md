@@ -109,6 +109,8 @@ Modification non sollicitée de la présentation d'un site web, à la suite du p
  - mise en place d'un email de vérification de  compte -> vérification si la personne à mentionné son propre email, pas un compte créé par robot.
  - mis en place de compte utilisateur sql à access limité.
 
+![mongo](https://cdn.discordapp.com/attachments/712410324325630033/714943023158395024/mongo.PNG)
+
 ***
 
 # Base de Données
