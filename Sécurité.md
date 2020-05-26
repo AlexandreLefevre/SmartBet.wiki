@@ -38,7 +38,7 @@ Un test d'intrusion est une méthode d'évaluation de la sécurité d'un systèm
 
 
 ### mis en place:
-`actuellement le site n'est pas accessible en ligne.`
+`Nous avons mis en place le protocol https pour notre site web.`
 ***
 
 # Logiciel
