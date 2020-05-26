@@ -144,4 +144,6 @@ Modification non sollicitée de la présentation d'un site web, à la suite du p
 `monitoring/login`
 ### mis en place:
 
+[lien sécu db](https://github.com/AlexandreLefevre/SmartBet/wiki/S%C3%A9curit%C3%A9-Base-De-Donn%C3%A9es)
+
 Les mot de passe utilisateur sont chiffrés.
