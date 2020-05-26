@@ -103,7 +103,11 @@ Modification non sollicitée de la présentation d'un site web, à la suite du p
 * ne pas afficher les CRLs et les invaliders apres loggout, timeout ou inaction.
 ### mis en place:
 
-Aucune données n'est accèssible en front -> tout en  backend.
+ - Aucune données n'est accèssible en front -> tout en  backend.
+ - Les librairies et framework sont à jour.
+ - librairie frontend 'ant design' évite les faille xss par design.
+ - mise en place d'un email de vérification de  compte -> vérification si la personne à mentionné son propre email, pas un compte créé par robot.
+ - mis en place de compte utilisateur sql à access limité.
 
 ***
 
