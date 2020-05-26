@@ -111,6 +111,9 @@ Modification non sollicitée de la présentation d'un site web, à la suite du p
 
 ![mongo](https://cdn.discordapp.com/attachments/712410324325630033/714943023158395024/mongo.PNG)
 
+1) certain utilisateur peuvent LIRE et ECRIRE sur la base de données.
+2) certain utilisateur peuvent juste lire.
+
 ***
 
 # Base de Données
