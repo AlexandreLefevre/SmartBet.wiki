@@ -1,6 +1,5 @@
 # Welcome to the riv4lgaming wiki!
-
-![fire](https://cdn.discordapp.com/attachments/712412115620724786/714873089204289546/fiire.png)
+![fire](https://cdn.discordapp.com/attachments/712412115620724786/714873700935270491/fiire.png)
 ![site](https://github.com/GillesTimothy/timot/blob/master/affiche.PNG)
 
 # Besoin Client : 
