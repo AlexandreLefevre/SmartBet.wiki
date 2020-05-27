@@ -122,41 +122,29 @@ pré-requis : US numéro 10, 11, 12.
 
 ## Priorité n°14 :
 
-En tant qu’utilisateur, je veux pouvoir mettre les résultats de mes matchs dans un tournoi afin de pouvoir avancer dans celui-ci.
-
-pré-requis : US numéro 13.
+En tant qu’utilisateur, je veux un site avec un design simple afin de pouvoir me retrouver facilement dans les différentes pages proposées.
 
 ## Priorité n°15 :
 
-En tant qu’utilisateur, je veux pouvoir visiter le profil d’un autre utilisateur du site afin de savoir les jeux auxquels il joue et son niveau sur ceux-ci.
-
-pré-requis : US numéro 8.
+En tant qu’utilisateur, je veux que le site soit responsive afin de pouvoir me connecter dessus depuis n’importe lequel de mes appareils. 
 
 ## Priorité n°16 :
 
-En tant qu’utilisateur, je veux un site avec un design simple afin de pouvoir me retrouver facilement dans les différentes pages proposées.
-
-## Priorité n°17 :
-
-En tant qu’utilisateur, je veux que le site soit responsive afin de pouvoir me connecter dessus depuis n’importe lequel de mes appareils. 
-
-## Priorité n°18 :
-
 En tant qu’utilisateur, je veux pouvoir contacter les modérateurs par mail(affichée sur le site web) afin de ne pas rester coincé en cas de problème sur le site web et pouvoir rendre un feedback à ceux ci si je le souhaite.
 
-## Priorité n°19 :
+## Priorité n°17 :
 
 En tant qu’utilisateur, je veux pouvoir supprimer mon compte à tout moment afin qu’on ne puisse pas me retrouver sur le site et que mes données soient effacées.
 
 pré-requis : US numéro 4.
 
-## Priorité n°20 :
+## Priorité n°18 :
 
 En tant qu’utilisateur, je veux un onglet historique qui enregistre mes performances dans les différents tournois auquel j’ai participé afin de garder une trace et de constater une  éventuelle évolution dans mon niveau de jeu.
 
 pré-requis : US numéro 4.
 
-## Priorité n°21 :
+## Priorité n°19 :
 
 En tant qu’utilisateur, je veux pouvoir accéder au site RivalGaminG sur mon navigateur internet afin de pouvoir le trouver le site en faisant une recherche sur n’importe quel navigateur.
 
