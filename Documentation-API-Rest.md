@@ -1,10 +1,10 @@
 ## tournois.js
 
-### exemple
-création d'un tournois avec les paramètre suivant ( nom - jeu - nbr de participants - division - description )
+### Exemple
+Création d'un tournoi avec les paramètres suivant ( nom - jeu - nbr de participants - division - description ).
 
- - renvoit `tournois created` en cas de succès.
- - renvoit `ce nom de tournois est déjà utilisé` en cas d'erreur.
+ - renvoie  `tournois created` en cas de succès.
+ - renvoie  `ce nom de tournois est déjà utilisé` en cas d'erreur.
 
 ![apidoc1](https://cdn.discordapp.com/attachments/712410725108285482/714504284623863808/apidoc.PNG)
 
@@ -16,8 +16,8 @@ création d'un tournois avec les paramètre suivant ( nom - jeu - nbr de partici
 création d'un compte utilisateur avec les paramètres suivant ( email - mot de passe - vérification du mot de passe - pseudo )
 
  - erreur si les mots de passe ne correspondent pas.
- - erreur si l'email ou le pseudo sont déjà utilisés.
- - renvoit `account created` en cas de succès.
+ - erreur si l'email ou le pseudo est déjà utilisé.
+ - renvoie `account created` en cas de succès.
 
 ![apidoc2](https://cdn.discordapp.com/attachments/712410725108285482/714505471205310464/apidoc2.PNG)
 
