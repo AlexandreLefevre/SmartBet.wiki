@@ -1,8 +1,5 @@
 # Tounoi.Js
-![](https://cdn.discordapp.com/attachments/712410324325630033/715277017368756315/api1.PNG)
-![](https://cdn.discordapp.com/attachments/712410324325630033/715277296717791312/api2.PNG)
-![](https://cdn.discordapp.com/attachments/712410324325630033/715277302065528913/api3.PNG)
-![](https://cdn.discordapp.com/attachments/712410324325630033/715277306624475176/api4.PNG)
+![](https://cdn.discordapp.com/attachments/712410324325630033/715315296268845086/unknown.png)
 
 # UpdateUser.Js
 ![](https://cdn.discordapp.com/attachments/712410324325630033/715277327164244038/api9.PNG)
