@@ -63,9 +63,11 @@ Les pages profils et données jeux sont modifiables en fonction des changement d
 
 Pour la mise en ligne du site, nous sommes passé par la plateforme Amazon. Nous avons choisi d'héberger notre site sur Amazon pour la gratuité et la simplicité d'utilisation. 
 
-# un site Web statique hébergé sur Amazon
+https://docs.aws.amazon.com/fr_fr/AmazonCloudFront/latest/DeveloperGuide/Introduction.html
 
-Dans un premier temps, nous avons utilisé CloudFront pour pour héberger un  site.
+### un site Web statique hébergé sur Amazon
+
+Nous avons utilisé CloudFront pour pour héberger notre site.
 
 Amazon CloudFront est un service web qui accélère la distribution de vos contenus web statiques et dynamiques, tels que des fichiers .html, .css, .js, multimédias et image, à vos utilisateurs.
 
