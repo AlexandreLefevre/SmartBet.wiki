@@ -67,9 +67,10 @@ https://docs.aws.amazon.com/fr_fr/AmazonCloudFront/latest/DeveloperGuide/Introdu
 
 ### un site Web statique hébergé sur Amazon
 
-Nous avons utilisé CloudFront pour pour héberger notre site.
-
-Amazon CloudFront est un service web qui accélère la distribution de vos contenus web statiques et dynamiques, tels que des fichiers .html, .css, .js, multimédias et image, à vos utilisateurs.
+lancer une ec2 sur aws
+puis jai clone notre projet
+puis jai lancer le front et le back en demon
+puis justulise l'adresse ip du serveur pour avoir le site
 
 ![1](https://cdn.discordapp.com/attachments/712412115620724786/715125511713718363/Capture_decran_70.png)
 
