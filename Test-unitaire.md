@@ -22,6 +22,10 @@ vérifie simplement que notre composant arrivé à réaliser son rendu sans prob
 
 ![smoke](https://cdn.discordapp.com/attachments/712410324325630033/715311764178468904/smoke.PNG)
 
+![](https://cdn.discordapp.com/attachments/712410324325630033/715314148900208761/unknown.png)
+![](https://cdn.discordapp.com/attachments/712410324325630033/715314252528746496/unknown.png)
+![](https://cdn.discordapp.com/attachments/712410324325630033/715314316387287100/unknown.png)
+
 ## Exemple de test intégration
 
 ### Création de tournoi
