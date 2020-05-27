@@ -1,6 +1,6 @@
 # Welcome to the riv4lgaming wiki!
 
-# [www.riv4lgaming.com](http://35.180.238.11/)
+# [www.riv4lgaming.be](http://35.180.238.11/)
 
 ![site](https://github.com/GillesTimothy/timot/blob/master/affiche.PNG)
 
