@@ -1,10 +1,11 @@
 Utilisation de l'outil Google Analytic permettant d'analyser l'activité sur notre site web.
 
-Google Analytic va nous permettre de mieux comprendre le comportement de nos clients sur notre site web.Grâce à celui-ci, les données récoltées pourront être analysées par la suite pour une amélioration de l'expérience utilisateur sur notre site. Nous pourrons aussi voir les pages les plus visitées et ainsi savoir lesquelles sont les plus intéressantes à améliorer et comprendre pourquoi moins de gens vont sur les autres pages, ect.
+Google Analytic va nous permettre de mieux comprendre le comportement de nos clients sur notre site web.
+Grâce à celui-ci, les données récoltées pourront être analysées par la suite pour une amélioration de l'expérience utilisateur sur notre site. Nous pourrons aussi voir les pages les plus visitées et ainsi savoir lesquelles sont les plus intéressantes à améliorer et comprendre pourquoi moins de gens vont sur les autres pages, ect.
 
 Nous avons la possibilité de récolter de nombreuses données.
 
-Sur une première page 'vue d'ensemble', nous avons la possibilité de voir la fréquentation de notre site et cela en fonction de la période que nous choisissons. Pour voir par exemple le nombre de nouveaux utilisateurs et voir si la fréquentation du site augmente ou non dans le temps. Nous pouvons également voir le temps qu'un utilisateur passe sur notre site pour voir s'il est juste de passage ou utilise réellement les fonctionnalité de notre site web.
+Sur une première page 'vue d'ensemble', nous avons la possibilité de voir la fréquentation de notre site et cela en fonction de la période que nous choisissons. Pour voir, par exemple, le nombre de nouveaux utilisateurs et voir si la fréquentation du site augmente ou non dans le temps. Nous pouvons également voir le temps qu'un utilisateur passe sur notre site et savoir s'il est juste de passage ou utilise réellement les fonctionnalité de notre site web.
 
 ![1](https://github.com/GillesTimothy/timot/blob/master/1.png)
 
