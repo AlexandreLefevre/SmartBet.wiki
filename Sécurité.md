@@ -101,18 +101,19 @@ Modification non sollicitée de la présentation d'un site web, à la suite du p
 * limité le nombre de tentative de  loggin et les loggers.
 * générer les  IDs de session coté serveur de manière aléatoire avec suffisamment d'entropie.
 * ne pas afficher les CRLs et les invaliders apres loggout, timeout ou inaction.
-### mis en place:
 
- - Aucune données n'est accèssible en front -> tout en  backend.
+### mise en place:
+
+ - Aucune données n'est accessible en front -> tout en  backend.
  - Les librairies et framework sont à jour.
- - librairie frontend 'ant design' évite les faille xss par design.
- - mise en place d'un email de vérification de  compte -> vérification si la personne à mentionné son propre email, pas un compte créé par robot.
- - mis en place de compte utilisateur sql à access limité.
+ - librairie frontend 'ant design' évite les failles xss par design.
+ - mise en place d'un email de vérification de compte -> vérification si la personne à mentionné son propre email, pas un compte créé par robot.
+ - mis en place de compte utilisateur sql à accès limité.
 
 ![mongo](https://cdn.discordapp.com/attachments/712410324325630033/714943023158395024/mongo.PNG)
 
-1) certain utilisateur peuvent LIRE et ECRIRE sur la base de données.
-2) certain utilisateur peuvent juste lire.
+1) certains utilisateurs peuvent LIRE et ECRIRE sur la base de données.
+2) certains utilisateurs peuvent juste lire.
 
 ***
 
@@ -146,4 +147,4 @@ Modification non sollicitée de la présentation d'un site web, à la suite du p
 
 [lien sécu db](https://github.com/AlexandreLefevre/SmartBet/wiki/S%C3%A9curit%C3%A9-Base-De-Donn%C3%A9es)
 
-Les mot de passe utilisateur sont chiffrés.
+Les mot de passe utilisateurs sont chiffrés.
