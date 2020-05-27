@@ -3,10 +3,7 @@
 ![](https://cdn.discordapp.com/attachments/712410324325630033/715277296717791312/api2.PNG)
 ![](https://cdn.discordapp.com/attachments/712410324325630033/715277302065528913/api3.PNG)
 ![](https://cdn.discordapp.com/attachments/712410324325630033/715277306624475176/api4.PNG)
-![](https://cdn.discordapp.com/attachments/712410324325630033/715277311435473026/api5.PNG)
-![](https://cdn.discordapp.com/attachments/712410324325630033/715277315969384478/api6.PNG)
-![](https://cdn.discordapp.com/attachments/712410324325630033/715277319740194966/api7.PNG)
-![](https://cdn.discordapp.com/attachments/712410324325630033/715277323267735684/api8.PNG)
+
 # UpdateUser.Js
 ![](https://cdn.discordapp.com/attachments/712410324325630033/715277327164244038/api9.PNG)
 ![](https://cdn.discordapp.com/attachments/712410324325630033/715278068381646989/api1A.PNG)
