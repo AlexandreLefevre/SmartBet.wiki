@@ -1,6 +1,6 @@
 Vous trouverez ci-dessous la doc que nous avons généré avec Postman. 
 
-## Documentation Postman
+# Documentation Postman
 Nous avons génerez la doc de certaines requêtes avec postman. Nous avons donc une page avec une partie de doc sur notre API.
 
 ![](https://cdn.discordapp.com/attachments/712410324325630033/715319294573150319/unknown.png)
