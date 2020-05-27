@@ -18,7 +18,7 @@ On récupère les requêtes xhr du back pour communiquer avec le serveur.
 
 ![t](https://cdn.discordapp.com/attachments/712410324325630033/715267549461348372/Capture_decran_80.png)
 
-## Exemple
+## Autre exemple
 
 Comme exemple concret de page dynamique dans notre site web, dès qu'un utilisateur est connecté il va pouvoir retrouver ses données personnelles sur les pages 'profil' et 'données jeux'. Les données présentes sur ces 2 pages sont introduites par l'utilisateur et peuvent être modifiées à tout moment.
 
