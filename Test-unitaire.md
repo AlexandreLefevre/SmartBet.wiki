@@ -26,7 +26,7 @@ Test connexion user :
 
 On rentre les paramètres d'un user.
  - on vérifie que la réponse soit un objet 'user'
- - on vérifie que le statu de la réponse soit 200 (= réussite).
+ - on vérifie que le statut de la réponse soit 200 (= réussite).
  - on vérifie que la réponse reprenne le mail et le mot de passe.
 
 ![](https://cdn.discordapp.com/attachments/712410324325630033/715314148900208761/unknown.png)
@@ -35,7 +35,7 @@ Test enregistrement user :
 
 On rentre les paramètres de la création d'un compte  (pseudo - email - mdp - vérification mdp).
  - on vérifie que la réponse soit un objet 'user'
- - on vérifie que le statu de la réponse soit 200 (= réussite).
+ - on vérifie que le statut de la réponse soit 200 (= réussite).
  - on vérifie que la réponse reprenne le mail, le pseudo, le mot de passe et la vérification du mdp.
 
 ![](https://cdn.discordapp.com/attachments/712410324325630033/715314252528746496/unknown.png)
