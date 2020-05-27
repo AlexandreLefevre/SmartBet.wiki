@@ -32,6 +32,7 @@ Une fois le cluster créer le user et configuré les ip vous pourrez connect vot
 
 Vous arriverez sur une page tel que celle-ci : 
 ![](https://media.discordapp.net/attachments/712412081152065607/715127768328962178/brad4.PNG?width=677&height=677)
+
 Vous devrez utiliser l'URL donné pour le mettre dans le fichier index.js du server à la ligne 13. Vous devrez insérer le mdp que vous avez enregistré à la place de <password> dans l'url. 
 
 
