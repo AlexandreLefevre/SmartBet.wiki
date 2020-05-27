@@ -70,7 +70,11 @@ Décrit un paramètre transmis à votre méthode API.
  - example: Exemple détaillé, possibilité de plusieurs lignes.
 
 # Documentation Postman
-Nous avons génerez la doc de certaines requêtes avec postman.
-Ci-dessous ce trouve l'exemple du POST createtournament et GET profil.
+Nous avons génerez la doc de certaines requêtes avec postman. Nous avons donc une page avec une partie de doc sur notre API.
+
+![](https://cdn.discordapp.com/attachments/712410324325630033/715319294573150319/unknown.png)
+
+Vous trouverez ci-dessous 2 exemples avec le POST de createTournament et le GET de la partie de profil.
+
 ![](https://cdn.discordapp.com/attachments/712410324325630033/715253776080044052/doc_api_2.PNG)
 ![](https://cdn.discordapp.com/attachments/712410324325630033/715255431626489886/api_doc_3.PNG)
