@@ -32,8 +32,16 @@ Le trafic d'un site Web peut connaître des variations importantes. Des moments 
 
 AWS ne facture que les ressources que vous utilisez, sans frais d'avance ni contrat à long terme. Pour l'hébergement, AWS propose une tarification de paiement à l'utilisation ou une tarification mensuelle fixe. Pour notre part nous avons choisit l'option de la gratuité.
 
+ - Surveillance continue
+
+Avec AWS Config, nous pouvons surveiller et enregistrer en continu les changements de configuration de nos ressources AWS.
+
  - Beaucoup de documentation et facilité de mise en place
 
 ![ez](https://cdn.discordapp.com/attachments/712410324325630033/715241380892508170/ez.PNG)
 
 ## Explication configuration
+
+Lors de la mise en place de notre site nous avons pris choisit les fonctionnalité de surveillance
+
+![1234](https://cdn.discordapp.com/attachments/712410324325630033/715243667820118077/Inkedunknown_LI.jpg)
