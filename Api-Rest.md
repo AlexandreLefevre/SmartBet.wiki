@@ -1,4 +1,6 @@
 # Tounoi.Js
+Vous trouverez ci dessous notre API rest pour la création de tournoi avec le GET, PUT, DELETE et POST. 
+Nous utilisons bien entendu plus souvent le post qui est pour la création de tournoi.
 ![](https://cdn.discordapp.com/attachments/712410324325630033/715315296268845086/unknown.png)
 
 # UpdateUser.Js
