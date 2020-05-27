@@ -4,6 +4,12 @@
 
 ![site](https://github.com/GillesTimothy/timot/blob/master/affiche.PNG)
 
+# Liens
+
+Trello : [GlobalGaminG<3](https://trello.com/b/UpjNvUjz/rivalgaming-3)
+
+Clockify : https://clockify.me/dashboard
+
 # Besoin Client : 
 Le monde du gaming est en pleine évolution, on peut même dire que ce monde a carrément explosé depuis ces dernières années. Mais bien que celui-ci est en constante expansion les jeux sont des jeux d’équipes et les gens recherchent toujours des coéquipiers avec qui faire équipe sur les différents jeux.
 
@@ -23,11 +29,3 @@ Le site permettra donc aux utilisateurs de venir participer avec son/ses équipe
 
 Les tournois pourront être créés que pour les jeux dits compétitifs connus par le monde entier il sera exclusivement en français au début mais à terme il faudrait le mettre en anglais pour toucher un maximum de joueur. Étant donné que la majorité des personnes jouant au jeux vidéos sont anglophones ou parlent anglais.
 
-
-
-
-# Liens
-
-Trello : [GlobalGaminG<3](https://trello.com/b/UpjNvUjz/rivalgaming-3)
-
-Clockify : https://clockify.me/dashboard
