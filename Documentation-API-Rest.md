@@ -1,4 +1,17 @@
-## tournois.js
+Vous trouverez ci-dessous la doc que nous avons généré avec Postman. 
+
+## Documentation Postman
+Nous avons génerez la doc de certaines requêtes avec postman. Nous avons donc une page avec une partie de doc sur notre API.
+
+![](https://cdn.discordapp.com/attachments/712410324325630033/715319294573150319/unknown.png)
+
+Vous trouverez ci-dessous 2 exemples avec le POST de createTournament et le GET de la partie de profil.
+
+![](https://cdn.discordapp.com/attachments/712410324325630033/715253776080044052/doc_api_2.PNG)
+![](https://cdn.discordapp.com/attachments/712410324325630033/715255431626489886/api_doc_3.PNG)
+
+# Apidoc
+Nous avions essayé dans un premier temps de générer l'API doc depuis 'APIDOC' mais  ce fut sans succès nous vous laissons quand même ces quelques exemples de ce que nous avons essayé de faire.
 
 ### Exemple
 Création d'un tournoi avec les paramètres suivant ( nom - jeu - nbr de participants - division - description ).
@@ -68,13 +81,3 @@ Décrit un paramètre transmis à votre méthode API.
  - type: Format de réponse.
  - title: Titre court pour l'exemple.
  - example: Exemple détaillé, possibilité de plusieurs lignes.
-
-# Documentation Postman
-Nous avons génerez la doc de certaines requêtes avec postman. Nous avons donc une page avec une partie de doc sur notre API.
-
-![](https://cdn.discordapp.com/attachments/712410324325630033/715319294573150319/unknown.png)
-
-Vous trouverez ci-dessous 2 exemples avec le POST de createTournament et le GET de la partie de profil.
-
-![](https://cdn.discordapp.com/attachments/712410324325630033/715253776080044052/doc_api_2.PNG)
-![](https://cdn.discordapp.com/attachments/712410324325630033/715255431626489886/api_doc_3.PNG)
