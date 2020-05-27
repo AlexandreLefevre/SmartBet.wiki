@@ -102,8 +102,6 @@ Avec AWS Config, nous pouvons surveiller et enregistrer en continu les changemen
 
 ![ez](https://cdn.discordapp.com/attachments/712410324325630033/715241380892508170/ez.PNG)
 
-## Explication configuration
-
 ### mise en place
  - Lancer une ec2 sur aws.
 
