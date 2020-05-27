@@ -65,12 +65,12 @@ Pour la mise en ligne du site, nous sommes passé par la plateforme Amazon. Nous
 
 https://docs.aws.amazon.com/fr_fr/AmazonCloudFront/latest/DeveloperGuide/Introduction.html
 
-### un site Web statique hébergé sur Amazon
-
-lancer une ec2 sur aws
-puis jai clone notre projet
-puis jai lancer le front et le back en demon
-puis justulise l'adresse ip du serveur pour avoir le site
+### un site Web statique hébergé sur Amazon - Amazon Web Services
+### mise en place
+ - lancer une ec2 sur aws
+ - clone notre projet
+ - lancer le front et le back en demon
+ - utilisation l'adresse ip du serveur pour avoir le site
 
 ![1](https://cdn.discordapp.com/attachments/712412115620724786/715125511713718363/Capture_decran_70.png)
 
