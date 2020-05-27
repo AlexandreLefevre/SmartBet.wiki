@@ -32,4 +32,8 @@ Le trafic d'un site Web peut connaître des variations importantes. Des moments 
 
 AWS ne facture que les ressources que vous utilisez, sans frais d'avance ni contrat à long terme. Pour l'hébergement, AWS propose une tarification de paiement à l'utilisation ou une tarification mensuelle fixe. Pour notre part nous avons choisit l'option de la gratuité.
 
+ - Beaucoup de documentation et facilité de mise en place
+
+![ez](https://cdn.discordapp.com/attachments/712410324325630033/715241380892508170/ez.PNG)
+
 ## Explication configuration
