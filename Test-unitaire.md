@@ -17,6 +17,13 @@ Librairie de test en javascript, une extension de chai qui va nous permettre de 
 
 ## Exemple de test unitaire 
 
+smoke test : 
+vérifie simplement que notre composant arrivé à réaliser son rendu sans problème.
+
+![smoke](https://cdn.discordapp.com/attachments/712410324325630033/715311764178468904/smoke.PNG)
+
+## Exemple de test intégration
+
 ### Création de tournoi
 
 Voici nos tests unitaires sur la création de tournoi. 
