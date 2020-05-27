@@ -12,6 +12,47 @@ Clockify : https://clockify.me/dashboard
 
 Site : [www.riv4lgaming.be](http://35.180.238.11/)
 
+# Rapport
+
+R1	Client, besoin	https://github.com/AlexandreLefevre/SmartBet/wiki/Besoin-Client		
+		
+R2	User Stories	https://github.com/AlexandreLefevre/SmartBet/wiki/Backlog	
+			
+R3	Justif FE	https://github.com/AlexandreLefevre/SmartBet/wiki/Technologies-utilis%C3%A9es		
+		
+R4	Justif BE	https://github.com/AlexandreLefevre/SmartBet/wiki/Technologies-utilis%C3%A9es		
+		
+R5	Arch. et fonct. 	https://github.com/AlexandreLefevre/SmartBet/wiki/Arch.-et-fonct.	
+			
+R6	Diag. classes	https://github.com/AlexandreLefevre/SmartBet/wiki/Diagramme-de-classe		
+		
+R7	Justif DB	https://github.com/AlexandreLefevre/SmartBet/wiki/Technologies-utilis%C3%A9es	
+			
+R8	Diag. DB	https://github.com/AlexandreLefevre/SmartBet/wiki/Diagramme-DB		
+		
+R9	Doc API	https://github.com/AlexandreLefevre/SmartBet/wiki/Documentation-API-Rest	
+			
+R10	Manuel	https://github.com/AlexandreLefevre/SmartBet/wiki/Manuel-installation	
+			
+R11	Liens	https://github.com/AlexandreLefevre/SmartBet/wiki		
+		
+R12	Docs coachings	https://github.com/AlexandreLefevre/SmartBet/wiki/Avancement	
+			
+R13	Test unitaires	https://github.com/AlexandreLefevre/SmartBet/wiki/Test-unitaire		
+		
+R14	Analyse sécu	https://github.com/AlexandreLefevre/SmartBet/wiki/S%C3%A9curit%C3%A9	
+			
+R15	Bonus	https://github.com/AlexandreLefevre/SmartBet/wiki/BONUS--(Serveur-Discord)	
+			
+R16	Références	https://github.com/AlexandreLefevre/SmartBet/wiki/Source	
+			
+R17	Interactions clients	https://github.com/AlexandreLefevre/SmartBet/wiki/Communication-client	
+			
+R18	Fonct. groupe	https://github.com/AlexandreLefevre/SmartBet/wiki/Groupe	
+			
+R19	Conclu perso	https://github.com/AlexandreLefevre/SmartBet/wiki/Conclusion-personnelle	
+			
+
 # Besoin Client : 
 Le monde du gaming est en pleine évolution, on peut même dire que ce monde a carrément explosé depuis ces dernières années. Mais bien que celui-ci est en constante expansion les jeux sont des jeux d’équipes et les gens recherchent toujours des coéquipiers avec qui faire équipe sur les différents jeux.
 
