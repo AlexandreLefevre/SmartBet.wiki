@@ -1,6 +1,6 @@
 # Welcome to the riv4lgaming wiki!
 
-# www.riv4lgaming.com
+# http://riv4lgaming.be/
 
 ![site](https://github.com/GillesTimothy/timot/blob/master/affiche.PNG)
 
