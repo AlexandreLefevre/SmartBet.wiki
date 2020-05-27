@@ -22,15 +22,38 @@ vérifie simplement que notre composant arrivé à réaliser son rendu sans prob
 
 ![smoke](https://cdn.discordapp.com/attachments/712410324325630033/715311764178468904/smoke.PNG)
 
+Test connexion user : 
+
+On rentre les paramètres d'un user.
+ - on vérifie que la réponse soit un objet 'user'
+ - on vérifie que le statu de la réponse soit 200 (= réussite).
+ - on vérifie que la réponse reprenne le mail et le mot de passe.
+
 ![](https://cdn.discordapp.com/attachments/712410324325630033/715314148900208761/unknown.png)
+
+Test enregistrement user : 
+
+On rentre les paramètres de la création d'un compte  (pseudo - email - mdp - vérification mdp).
+ - on vérifie que la réponse soit un objet 'user'
+ - on vérifie que le statu de la réponse soit 200 (= réussite).
+ - on vérifie que la réponse reprenne le mail, le pseudo, le mot de passe et la vérification du mdp.
+
 ![](https://cdn.discordapp.com/attachments/712410324325630033/715314252528746496/unknown.png)
+
+Test array division : 
+
+On test que l'array division est initialement vide.
+
+On rentre trois valeurs de division dans l'array ( argent - gold - platine )
+ - on vérifie que la taille de l'array soit égal à 3.
+
 ![](https://cdn.discordapp.com/attachments/712410324325630033/715314316387287100/unknown.png)
 
 ## Exemple de test intégration
 
 ### Création de tournoi
 
-Voici nos tests unitaires sur la création de tournoi. 
+Voici nos tests intégration sur la création de tournoi. 
 
 ![](https://media.discordapp.net/attachments/712410725108285482/713664785971019816/create_tournoi.PNG)
 
