@@ -3,7 +3,7 @@
 Notre site web à la demande de notre professeur et du client se doit de contenir des pages web dynamiques et outre la demande de ceux-ci avoir des pages dynamiques est souvent plus agréable pour l'utilisateur. C'est à dire des pages qui vont varier en fonction de l'utilisateur qui sera connecté sur le site et qui changeront au cours du temps. A l'inverse, une page web statique reste identique après chaque consultation.
 
 ## Explication
-Nos pages sont dynamiques au niveau du frontend et du backend.
+Nos pages sont dynamiques au niveau du frontend.
 
 Nous utilisons un framework react avec les fonctions  setState.
 Le render() permet de modifier la page et de la rendre dynamique a chaque fois qu'on change une information dans le state.
