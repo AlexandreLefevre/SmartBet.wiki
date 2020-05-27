@@ -11,6 +11,6 @@ Nous introduisons les différents paramètres requis (pseudo,email,password,pass
 ![](https://media.discordapp.net/attachments/712410324325630033/714509078809935982/postman4.PNG?width=1443&height=637)
 Nous introduisons les différents paramètres requis (name,division,nbr_participant_max,description) , l'api nous renvoie "tournoi created" pour nous validé qu'un tournoi est créé.
 # Collection
-Afin de ne pas devoir tout tester à la main, nous avons créer une collection qui reprend quelques un de nos test d'intégrations.
+Afin de ne pas devoir tout tester à la main, nous avons créer une collection qui reprend quelques un de nos test d'intégrations et donc des tests sur notre API. 
 
 ![](https://cdn.discordapp.com/attachments/712410324325630033/715209147133460500/batterietest.PNG)
