@@ -10,9 +10,9 @@ Lors de la réalisation de ce projet nous n'avons pas spécialement utilisé de 
 
 Nous n'avons pas souhaité utiliser de branches parallèles lors de ce projet simplement pour que toutes les personnes du groupe puissent toujours voir la dernière version du projet avec toutes les fonctionnalité implémentées. De sorte que chacun puissent travailler sur toutes les parties du projet et aider ses camarades à tout moment.
 
-Cette manière de travaillée ne nous a aucunement posé problème au cours de notre projet. Notre groupe étant assez restreint (3 personnes) nous n'avons pas rencontré de conflit lors de nos pushs sur le github. Cependant, nous nous rendons bien compte que pour travaillé dans une entreprise ou autre il nous faudra utiliser différentes branches dans le github pour que tout soit plus clair et bien divisé.
+Cette manière de travailler ne nous a aucunement posé problème au cours de notre projet. Notre groupe étant assez restreint (3 personnes) nous n'avons pas rencontré de conflit lors de nos pushs sur le github. Cependant, nous nous rendons bien compte que pour travailler dans une entreprise ou autre il nous faudra utiliser différentes branches dans le github pour que tout soit plus clair et bien divisé.
 
-Pour améliorer la productivité de notre équipe nous nous sommes répartis les différents points à mettre en place lors de réunions hebdomadaire pendant lesquelles nous utilisions des outils tel que trello pour identifier les différents points qu'il reste à implémenter dans le projet. 
+Pour améliorer la productivité de notre équipe nous nous sommes répartis les différents points à mettre en place lors de réunions hebdomadaires pendant lesquelles nous utilisions des outils tel que trello pour identifier les différents points qu'il reste à implémenter dans le projet. 
 
 
 
