@@ -66,3 +66,13 @@ Pour la mise en ligne du site, nous sommes passé par la plateforme Amazon. Nous
 # un site Web statique hébergé sur Amazon
 
 Dans un premier temps, nous avons utilisé CloudFront pour pour héberger un  site statique.
+
+![1](https://cdn.discordapp.com/attachments/712412115620724786/715125511713718363/Capture_decran_70.png)
+
+![2](https://cdn.discordapp.com/attachments/712412115620724786/715125828937187349/Capture_decran_71.png)
+
+![3](https://cdn.discordapp.com/attachments/712412115620724786/715126090296983552/Capture_decran_72.png)
+
+![4](https://cdn.discordapp.com/attachments/712412115620724786/715126413081968700/Capture_decran_73.png)
+
+![5](https://cdn.discordapp.com/attachments/712412115620724786/715126654166368296/Capture_decran_75.png)
