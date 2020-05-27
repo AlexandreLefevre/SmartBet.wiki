@@ -43,12 +43,12 @@ Avec AWS Config, nous pouvons surveiller et enregistrer en continu les changemen
 ## Explication configuration
 
 ### mise en place
- - lancer une ec2 sur aws.
+ - Lancer une ec2 sur aws.
 
-Amazon Elastic Compute Cloud (Amazon EC2) est un service Web fournissant une capacité de calcul redimensionnable dans le cloud. Il est conçu pour faciliter l'informatique à l'échelle d'Internet pour les développeurs.
+Amazon Elastic Compute Cloud ou EC2 est un service proposé par Amazon permettant à des tiers de louer des serveurs sur lesquels exécuter leurs propres applications web.
 
- - clone des fichiers de notre projet.
- - lancer le front et le back en demon.
- - utilisation l'adresse ip du serveur pour pouvoir accèder à notre le site en ligne.
+ - Clone des fichiers de notre projet.
+ - Lancer le front et le back en demon.
+ - Utilisation l'adresse ip du serveur pour pouvoir accèder à notre le site en ligne.
 
 ![1234](https://cdn.discordapp.com/attachments/712410324325630033/715243667820118077/Inkedunknown_LI.jpg)
