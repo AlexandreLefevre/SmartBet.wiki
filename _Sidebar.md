@@ -30,6 +30,7 @@
  - [Documentation de l'API Rest](https://github.com/AlexandreLefevre/SmartBet/wiki/Documentation-API-Rest)
  - [Diagramme DB](https://github.com/AlexandreLefevre/SmartBet/wiki/Diagramme-DB)
  - [Configuration serveur](https://github.com/AlexandreLefevre/SmartBet/wiki/Configuration-serveur)
+ - [Api Rest]
 
 # FrontEnd
 
