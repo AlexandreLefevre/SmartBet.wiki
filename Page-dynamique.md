@@ -1,10 +1,18 @@
-## Explication
+## Page dynamique
 
 Notre site web à la demande de notre professeur et du client se doit de contenir des pages web dynamiques et outre la demande de ceux-ci avoir des pages dynamiques est souvent plus agréable pour l'utilisateur. C'est à dire des pages qui vont varier en fonction de l'utilisateur qui sera connecté sur le site et qui changeront au cours du temps. A l'inverse, une page web statique reste identique après chaque consultation.
 
-Les pages dynamiques de notre site seront modifiables via des formulaires.
+## Explication
+Nos pages sont dynamiques au niveau du frontend et du backend.
 
-Nous allons par exemple utilisé des pages dynamiques pour l'affichage des tournois, car la page sera modifié a chaque création de tournoi. Nous allons également utiliser des pages dynamiques pour les parties profil, données jeux et historique qui seront personnalisées en fonction de l'utilisateur connecté sur le site.
+Nous utilisons un framework react avec les fonctions  setState.
+Le render() permet de modifier la page et de la rendre dynamique a chaque fois qu'on change une information dans le state.
+
+![setstate](https://cdn.discordapp.com/attachments/712410324325630033/715266151973781654/setstate.PNG)
+
+![avantliste](https://cdn.discordapp.com/attachments/712410324325630033/715266161192992799/avantliste.PNG)
+
+![apresliste](https://cdn.discordapp.com/attachments/712410324325630033/715266170718257332/apresliste.PNG)
 
 ## Exemple
 
