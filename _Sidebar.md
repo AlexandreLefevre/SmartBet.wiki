@@ -45,4 +45,3 @@
 # Sécurité
 
  - [Sécurité](https://github.com/AlexandreLefevre/SmartBet/wiki/Sécurité)
- - [Base De Données](https://github.com/AlexandreLefevre/SmartBet/wiki/S%C3%A9curit%C3%A9-Base-De-Donn%C3%A9es)
