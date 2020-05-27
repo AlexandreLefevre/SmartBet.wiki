@@ -47,6 +47,8 @@ Avec AWS Config, nous pouvons surveiller et enregistrer en continu les changemen
 
 Amazon Elastic Compute Cloud ou EC2 est un service proposé par Amazon permettant à des tiers de louer des serveurs sur lesquels exécuter leurs propres applications web.
 
+sous linux : 
+
  - Clone des fichiers de notre projet.
  - Lancer le front et le back en demon.
  - Utilisation l'adresse ip du serveur pour pouvoir accèder à notre le site en ligne.
