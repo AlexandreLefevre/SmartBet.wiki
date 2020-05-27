@@ -61,4 +61,8 @@ Les pages profils et données jeux sont modifiables en fonction des changement d
 
 ## Techniques de déploiement
 
-Pour la mise en ligne du site, nous sommes passé par la plateforme ...
+Pour la mise en ligne du site, nous sommes passé par la plateforme Amazon. Nous avons choisi d'héberger notre site sur Amazon pour la gratuité et la simplicité d'utilisation. 
+
+# un site Web statique hébergé sur Amazon
+
+Dans un premier temps, nous avons utilisé CloudFront pour pour héberger un  site statique.
