@@ -42,6 +42,13 @@ Avec AWS Config, nous pouvons surveiller et enregistrer en continu les changemen
 
 ## Explication configuration
 
-Lors de la mise en place de notre site nous avons pris choisit les fonctionnalité de surveillance
+### mise en place
+ - lancer une ec2 sur aws.
+
+Amazon Elastic Compute Cloud (Amazon EC2) est un service Web fournissant une capacité de calcul redimensionnable dans le cloud. Il est conçu pour faciliter l'informatique à l'échelle d'Internet pour les développeurs.
+
+ - clone des fichiers de notre projet.
+ - lancer le front et le back en demon.
+ - utilisation l'adresse ip du serveur pour pouvoir accèder à notre le site en ligne.
 
 ![1234](https://cdn.discordapp.com/attachments/712410324325630033/715243667820118077/Inkedunknown_LI.jpg)
