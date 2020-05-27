@@ -8,7 +8,7 @@ Nos pages sont dynamiques au niveau du frontend.
 Nous utilisons un framework react avec les fonctions  setState.
 Le render() permet de modifier la page et de la rendre dynamique a chaque fois qu'on change une information dans le state.
 
-On récupère les requêtes ajax du back pour communiquer avec le serveur.
+On récupère les requêtes xhr du back pour communiquer avec le serveur.
 
 ![setstate](https://cdn.discordapp.com/attachments/712410324325630033/715266151973781654/setstate.PNG)
 
