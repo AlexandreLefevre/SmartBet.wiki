@@ -93,5 +93,6 @@ Décrit un paramètre transmis à votre méthode API.
 * Un portrait de l'abbesse, portant son habit, est exposé au Musée Communal d’Archéologie, d’Art et d’Histoire de Nivelles. 
 * L’Office du Tourisme de Nivelles organise des visites guidées de cet édifice.
 * Elle accueille depuis 2016 l'atelier d'un marionnettiste au deuxième étage.
+
 My Puppet Project est une plateforme de formation en arts de la marionnette ouverte pour différents publics : étudiants en arts de la scène, Hautes écoles, enseignants, animateurs, artistes en herbe ou confirmés, artistes professionnels…. Forts d’une expérience de plus de 20 ans, elle défend une approche vivante et originale de la marionnette.
 
