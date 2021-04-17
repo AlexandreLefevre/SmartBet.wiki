@@ -83,16 +83,13 @@ Décrit un paramètre transmis à votre méthode API.
  - example: Exemple détaillé, possibilité de plusieurs lignes.
 
 
-# Description
+# Description:  * La Tourette est une résidence de campagne dressée le long de l'avenue de la tour de guet, à proximité du parc de la Dodaine,  que Marguerite de Haynin, princesse-abbesse de Nivelles de 1604 à 1623, se fit ériger en dehors des murs de la Ville comme résidence de campagne à la fin du XVIe siècle. Au premier étage, remarquez la poutre centrale qui porte le blason de Marguerite de Haynin. * Il s’agit d’un édifice de style traditionnel, en briques rouges striées de bandeaux de pierre blanche, comportant un corps de logis carré de trois niveaux, éclairés par des fenêtres à meneau et traverse de pierre bleue, et une tourelle d'escalier semi-circulaire. * La Tourette fait l'objet d'un classement au titre des monuments historiques depuis le 5 novembre 1965.
 
-* La Tourette est une résidence de campagne dressée le long de l'avenue de la tour de guet, à proximité du parc de la Dodaine,  que Marguerite de Haynin, princesse-abbesse de Nivelles de 1604 à 1623, se fit ériger en dehors des murs de la Ville comme résidence de campagne à la fin du XVIe siècle. Au premier étage, remarquez la poutre centrale qui porte le blason de Marguerite de Haynin.
-* Il s’agit d’un édifice de style traditionnel, en briques rouges striées de bandeaux de pierre blanche, comportant un corps de logis carré de trois niveaux, éclairés par des fenêtres à meneau et traverse de pierre bleue, et une tourelle d'escalier semi-circulaire.
-* La Tourette fait l'objet d'un classement au titre des monuments historiques depuis le 5 novembre 1965.
-
-### Information supplémentaire
+### Informations supplémentaires
 * Un portrait de l'abbesse, portant son habit, est exposé au Musée Communal d’Archéologie, d’Art et d’Histoire de Nivelles. 
 * L’Office du Tourisme de Nivelles organise des visites guidées de cet édifice.
 * Elle accueille depuis 2016 l'atelier d'un marionnettiste au deuxième étage.
 
 My Puppet Project est une plateforme de formation en arts de la marionnette ouverte pour différents publics : étudiants en arts de la scène, Hautes écoles, enseignants, animateurs, artistes en herbe ou confirmés, artistes professionnels…. Forts d’une expérience de plus de 20 ans, elle défend une approche vivante et originale de la marionnette.
 
+## Description:  * Nivelles (en néerlandais Nijvel, en wallon Nivele) est une ville francophone de Belgique située en Région wallonne dans la province du Brabant wallon, chef-lieu de l"arrondissement administratif et judiciaire de Nivelles. * Sa latitude est de 50° 35" N, pour une longitude de 4° 19" E et une altitude de 65 à 167 mètres * Une superficie de 6 060 hectares lui confère une densité de 429 habitants au kilomètre carré. Elle est située en aval par rapport aux campagnes environnantes.
